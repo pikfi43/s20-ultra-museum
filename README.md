@@ -1,56 +1,51 @@
 # Galaxy S20 Ultra: The Ultra Experience
 
-Интерактивный 3D-музей смартфона Samsung Galaxy S20 Ultra 5G (SM-G988B) в браузере. Модель построена скриптами Blender из 178 деталей: её можно разобрать, просветить рентгеном, разрезать и собрать обратно.
+[Русская версия](README.ru.md)
 
-**[Открыть сайт](https://s20-ultra-experience.dinikxi.workers.dev/)**
+An interactive 3D museum of one phone, the Samsung Galaxy S20 Ultra 5G (SM-G988B), running in the browser. The model is built from 178 separate parts by Blender scripts. You can take it apart, X-ray it, cut it open and put it back together.
 
-![Обзор](docs/images/overview.webp)
-![Разборка](docs/images/disassemble.webp)
+**[Open the live site](https://s20-ultra-experience.dinikxi.workers.dev/)** (interface in English and Russian)
 
-## Возможности
+![Overview](docs/images/overview.webp)
+![Disassembly](docs/images/disassemble.webp)
 
-- 11 залов: устройство, разборка по уровням, лаборатории камер, дисплея и инженерная, бесконечный зум, сборка, фотостудия, хронология, сравнение.
-- Русский и английский интерфейс.
-- Мышь и касания, отдельные раскладки для телефона в вертикальном и горизонтальном положении.
-- Три профиля качества.
-- Строгая политика безопасности содержимого.
+## What is inside
 
-## Технологии
+- 11 rooms: the device, level-by-level teardown, camera, display and engineering labs, infinite zoom, build it yourself, photo studio, timeline and comparison.
+- Infinite zoom from the whole phone down to a single pixel of the 108 MP sensor.
+- No downloaded textures from photographs: every texture is drawn by code, and every sound is synthesised.
+- Mouse and touch, with separate layouts for phones in portrait and landscape.
+- Three quality profiles and a strict Content Security Policy.
 
-React, TypeScript, Three.js, React Three Fiber, Vite, Zustand. Модель: Blender (bpy), glTF Transform, KTX2, Meshopt. Тесты: Vitest и Playwright.
+## Stack
 
-## Запуск
+React, TypeScript, Three.js, React Three Fiber, Vite, Zustand. Model pipeline: Blender (bpy), glTF Transform, KTX2, Meshopt. Tests: Vitest and Playwright.
 
-Нужны Node.js и npm. Готовые модели лежат в репозитории, Blender для запуска не требуется.
+## Running it
+
+You need Node.js and npm. The built models are in the repository, so Blender is not required.
 
     npm install
     npm run dev
 
-| Команда | Назначение |
+| Command | Purpose |
 |---|---|
-| `npm run build` | Проверка типов и продакшн-сборка в `dist` |
-| `npm run preview` | Просмотр сборки с теми же заголовками, что на хостинге |
-| `npm run share` | Сборка, доступная другим устройствам локальной сети на порту 4173 |
-| `npm test` | Модульные тесты |
-| `npm run test:e2e` | Сценарии в Chrome, после `npm run build` |
-| `npm run model` | Пересборка модели из скриптов Blender |
-| `node scripts/audit.mjs` | Обход залов: перевод, перекрытия элементов, ошибки |
-| `node scripts/phone.mjs webkit portrait` | Проверка раскладки и касаний |
-| `node scripts/measure.mjs fps` | Замеры на запущенном `preview`: также `leak` и `load` |
+| `npm run build` | Type check and production build into `dist` |
+| `npm run preview` | Serve the build with the same headers as the hosting |
+| `npm test` | Unit tests |
+| `npm run test:e2e` | Browser scenarios in Chrome, after `npm run build` |
+| `npm run model` | Rebuild the model from the Blender scripts |
 
-## Развёртывание
+## Deployment
 
-На статический хостинг выкладывается содержимое `dist`. Файл `public/_headers` задаёт заголовки безопасности и попадает в сборку. Декодеру текстур Basis требуется `unsafe-eval`, поэтому сборка выносит его в отдельный воркер `basis/ktx2-worker.js` с собственной политикой; политика страницы остаётся строгой (`scripts/basis-worker.ts`).
+Upload the contents of `dist` to a static host. `public/_headers` sets the security headers and is copied into the build. The Basis texture decoder needs `unsafe-eval`, so the build moves it into its own worker, `basis/ktx2-worker.js`, with a separate policy. The page itself stays strict (`scripts/basis-worker.ts`).
 
-## Документация
+## How accurate is the model
 
-- [Архитектура](docs/ARCHITECTURE.md)
-- [Построение модели](docs/BLENDER_PIPELINE.md)
-- [Источники](docs/REFERENCE_CATALOG.md)
-- [Проверки и ограничения](docs/STATUS.md)
+110 parts are confirmed by a source, 41 are approximated and 27 are schematic. See [sources](docs/REFERENCE_CATALOG.md) and [checks and limitations](docs/STATUS.md). The detailed documents are in Russian.
 
-## Лицензии
+## License
 
-Код: [MIT](LICENSE). Модели, текстуры и изображения: [CC BY-NC 4.0](ASSETS.md). Сторонние компоненты: [THIRD_PARTY.md](THIRD_PARTY.md).
+Code: [MIT](LICENSE). Models, textures and images: [CC BY-NC 4.0](ASSETS.md). Third-party components: [THIRD_PARTY.md](THIRD_PARTY.md).
 
-Неофициальный учебный проект, не связанный с Samsung Electronics. Подробнее в [TRADEMARKS.md](TRADEMARKS.md).
+This is an unofficial educational project, not affiliated with or endorsed by Samsung Electronics. See [TRADEMARKS.md](TRADEMARKS.md).
