@@ -8,7 +8,7 @@ import { panelBeside, TOUCH } from '@/app/input';
 import { useApp, type AppState } from '@/app/store';
 import { worldCentre } from '@/device/pose';
 import { getPart, sizeOf } from '@/device/registry';
-import { FITTED, frameLab, freeArea } from './framing';
+import { fitted, frameLab, freeArea, zoomBack } from './framing';
 import { zoomPose } from './zoomPath';
 
 type V = [number, number, number];
@@ -49,7 +49,7 @@ function poseFor(s: AppState): Pose {
 }
 
 /** Which state changes should move the camera on their own. */
-const poseKey = (s: AppState): string => [s.section, s.section === 'device' ? s.view : '', s.section === 'camera' ? s.camModule + s.camCompare : '', s.section === 'engineering' ? s.topic : '', s.section === 'studio' ? s.studio === 'macro' : ''].join('|');
+const poseKey = (s: AppState): string => [s.section, s.section === 'device' ? s.view : '', s.section === 'camera' ? s.camModule + s.camCompare : '', s.section === 'engineering' ? s.topic : '', s.section === 'studio' ? `${s.studio === 'macro'}${s.uiHidden}` : ''].join('|');
 
 export function CameraRig() {
   const ref = useRef<CameraControlsImpl>(null);
@@ -63,9 +63,8 @@ export function CameraRig() {
   const beside = panelBeside(size.width, size.height);
   const fit = !beside ? Math.max(1, 0.92 / (size.width / size.height)) * (size.width < 520 ? 0.78 : 0.9) : Math.max(1, 1.25 / (size.width / size.height));
 
-  const section = useApp((s) => s.section);
   // Labs also follow the window itself. A phone's height changes with the browser's bars, which must not move the view.
-  const refit = FITTED.has(section) ? `${size.width}${TOUCH ? '' : `x${size.height}`}` : '';
+  const refit = fitted(useApp.getState(), size.width, size.height) ? `${size.width}${TOUCH ? '' : `x${size.height}`}` : '';
 
   /** The room's own view; labs fit it to whatever they are showing. */
   const labPose = useRef<Pose | null>(null);
@@ -75,7 +74,7 @@ export function CameraRig() {
     const c = ref.current;
     if (!c) return;
     const s = useApp.getState();
-    const lab = p === labPose.current ? frameLab(s, p.dir, 28, size.width, size.height) : null;
+    const lab = p === labPose.current && fitted(s, size.width, size.height) ? frameLab(s, p.dir, 28, size.width, size.height) : null;
     if (lab) {
       const at = new THREE.Vector3(...p.dir).normalize().multiplyScalar(lab.dist).add(new THREE.Vector3(...lab.target));
       c.maxDistance = lab.dist * 1.8;
@@ -103,7 +102,11 @@ export function CameraRig() {
     rig.controls = ref.current;
     (window as unknown as { __view: () => { distance: number; x: number; y: number } }).__view = () => { const t = ref.current!.getTarget(new THREE.Vector3()); return { distance: ref.current!.distance, x: t.x, y: t.y }; };
     rig.reset = () => { lastExplode.current = -1; move(home(), true); };
-    rig.face = (f) => move({ dir: { front: [0, 0, -1], back: [0, 0, 1], side: [-1, 0, 0.02], port: [0.05, -1, 0.25] }[f] as V, target: f === 'port' ? [0, -7, 0] : [0, 0, 0], dist: f === 'port' ? 18 : 43 }, true);
+    rig.face = (f) => {
+      const p: Pose = { dir: { front: [0, 0, -1], back: [0, 0, 1], side: [-1, 0, 0.02], port: [0.05, -1, 0.25] }[f] as V, target: f === 'port' ? [0, -7, 0] : [0, 0, 0], dist: f === 'port' ? 18 : 43 };
+      if (f !== 'port') labPose.current = p; // whole-phone views are fitted like the room's own
+      move(p, true);
+    };
     rig.focus = (id) => {
       const c = ref.current;
       if (!c) return;
@@ -154,8 +157,8 @@ export function CameraRig() {
       const low = wide && size.height <= 500;
       const none = s.uiHidden || s.section === 'overview';
       const dx = none ? 0 : wide ? Math.min(200, size.width * (low ? 0.21 : 0.13)) : 0;
-      const dy = none ? (low ? size.height * 0.12 : wide ? 0 : size.height * (size.height < 600 ? 0.17 : 0.13)) : low ? size.height * (s.section === 'disassemble' ? 0.14 : 0.03) : wide ? (s.section === 'disassemble' ? size.height * 0.1 : 0) : size.height * 0.2;
-      if (FITTED.has(s.section)) {
+      const dy = none ? (low ? size.height * 0.12 : wide ? 0 : size.height * (size.height < 600 ? 0.17 : 0.13)) : !wide && s.section === 'zoom' ? size.height / 2 - freeArea(size.width, size.height).cy : low ? size.height * (s.section === 'disassemble' ? 0.14 : 0.03) : wide ? (s.section === 'disassemble' ? size.height * 0.1 : 0) : size.height * 0.2;
+      if (fitted(s, size.width, size.height)) {
         const f = freeArea(size.width, size.height);
         cam.setViewOffset(size.width, size.height, size.width / 2 - f.cx, size.height / 2 - f.cy, size.width, size.height);
         cam.updateProjectionMatrix();
@@ -165,7 +168,7 @@ export function CameraRig() {
       cam.updateProjectionMatrix();
     };
     apply();
-    return useApp.subscribe((s, p) => { if (s.section !== p.section || s.uiHidden !== p.uiHidden) apply(); });
+    return useApp.subscribe((s, p) => { if (s.section !== p.section || s.uiHidden !== p.uiHidden || s.studio !== p.studio) apply(); });
   }, [camera, size]);
 
   useFrame(() => {
@@ -177,6 +180,7 @@ export function CameraRig() {
       zooming.current = true;
       c.enabled = false;
       const z = zoomPose(live.zoomPath);
+      z.dist *= zoomBack(live.zoomPath, size.width, size.height);
       cam.position.set(z.x + z.lean * z.dist, z.y + z.lean * 0.35 * z.dist, z.z + z.dist * Math.sqrt(1 - z.lean * z.lean));
       cam.up.set(0, 1, 0);
       cam.lookAt(z.x, z.y, z.z);

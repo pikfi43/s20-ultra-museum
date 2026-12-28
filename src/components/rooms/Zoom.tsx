@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { goal, live } from '@/animations/live';
 import { useL, useV } from '@/data/i18n';
+import { zoomBack } from '@/scenes/framing';
 import { fieldWidthMm, stageAt, ZOOM_STAGES } from '@/scenes/zoomPath';
 import { Caliper } from '../ui';
 
@@ -30,7 +31,7 @@ export default function Zoom() {
     window.addEventListener('touchmove', drag, { passive: true });
     let f = 0;
     const loop = (): void => {
-      if (read.current) read.current.textContent = V(scale(fieldWidthMm(live.zoomPath, 28, window.innerWidth / window.innerHeight), L));
+      if (read.current) read.current.textContent = V(scale(fieldWidthMm(live.zoomPath, 28, window.innerWidth / window.innerHeight) * zoomBack(live.zoomPath, window.innerWidth, window.innerHeight), L));
       f = requestAnimationFrame(loop);
     };
     loop();

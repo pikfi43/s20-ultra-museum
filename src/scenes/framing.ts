@@ -9,11 +9,25 @@ import { familyOf, PARTS, type Part } from '@/device/registry';
 export interface Free { cx: number; cy: number; w: number; h: number }
 /** Rooms whose camera fits itself to what is on show. */
 export const FITTED: ReadonlySet<string> = new Set(['camera', 'engineering', 'build']);
-/** The part of the window no panel covers in the labs, in pixels. Follows the layout in styles.css. */
+/** On a phone the panel takes the lower part of the screen, so these rooms fit the whole phone above it as well. */
+const PHONE_FITTED: ReadonlySet<string> = new Set(['device', 'display', 'studio', 'arena']);
+export function fitted(s: AppState, w: number, h: number): boolean {
+  if (FITTED.has(s.section)) return true;
+  return !panelBeside(w, h) && !s.uiHidden && PHONE_FITTED.has(s.section) && !(s.section === 'studio' && s.studio === 'macro');
+}
+/** How much farther than usual the zoom starts on a narrow screen, so the whole phone is in view before the dive. */
+export function zoomBack(t: number, w: number, h: number): number {
+  if (panelBeside(w, h)) return 1;
+  const tall = 16.69 / (2 * 46 * Math.tan((28 * Math.PI) / 360)); // share of the window the phone fills from the usual start
+  const k = Math.max(1, (tall * h) / (freeArea(w, h).h * 0.94));
+  const x = Math.min(1, Math.max(0, t / 0.16));
+  return 1 + (k - 1) * (1 - x * x * (3 - 2 * x));
+}
+/** The part of the window no panel covers, in pixels. Follows the layout in styles.css. */
 export function freeArea(w: number, h: number): Free {
   const box = (l: number, t: number, r: number, b: number): Free => ({ cx: (l + r) / 2, cy: (t + b) / 2, w: r - l, h: b - t });
   if (h <= 500 && w > h) return box(16, 14, w - Math.min(w * 0.44, 400) - 24, h - 56);
-  if (!panelBeside(w, h)) return box(14, 58, w - 14, h * 0.56 - 70);
+  if (!panelBeside(w, h)) return box(14, 58, w - 14, h * 0.6 - 70);
   const pad = Math.min(34, Math.max(16, w * 0.022));
   return box(w <= 1180 ? 220 : 262, 40, w - pad - (w <= 1180 ? 340 : 380) - 24, h - 40);
 }
@@ -26,6 +40,7 @@ function subject(s: AppState): { parts: Part[]; at: Partial<LiveValues> } | null
   }
   if (s.section === 'engineering') return { parts: PARTS.filter((p) => TOPIC_PARTS[s.topic].includes(p.part_id)), at: { chip: s.topic === 'chip' ? 1 : 0 } };
   if (s.section === 'build') return { parts: PARTS.filter((p) => p.group === 'frame'), at: {} };
+  if (PHONE_FITTED.has(s.section)) return { parts: [...PARTS], at: { layers: s.section === 'display' ? 1 : 0 } };
   return null;
 }
 

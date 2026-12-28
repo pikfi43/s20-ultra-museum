@@ -208,7 +208,7 @@ a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; 
   .gauge a::before, .gauge a:hover::before { left: 50%; top: 0; width: 1px; height: 6px; scale: none; }
   .gauge a[aria-current] span { translate: none; }
   .gauge a[aria-current]::before { width: 2px; height: 11px; scale: none; }
-  .bench, .arena { left: 8px; right: 8px; width: auto; top: auto; bottom: var(--bar); max-height: 44dvh; padding: 18px; border-radius: 26px; }
+  .bench, .arena { left: 8px; right: 8px; width: auto; top: auto; bottom: var(--bar); max-height: 40dvh; padding: 18px; border-radius: 26px; }
   .room-disassemble .bench { max-height: 23dvh; }
   .deck { left: 8px; right: 8px; translate: none; width: auto; bottom: calc(var(--bar) + 23dvh + 8px); padding: 12px 14px; }
   .deck .line:last-child { display: none; }
