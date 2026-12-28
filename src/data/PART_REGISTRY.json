@@ -1,0 +1,11058 @@
+{
+ "device": "Samsung Galaxy S20 Ultra 5G",
+ "model": "SM-G988B",
+ "platform": "Exynos 990",
+ "units": "metres, explode vectors in millimetres",
+ "axes": "X right and Y up when facing the back, Z out of the back",
+ "sources": {
+  "xray": "iFixit / Creative Electron X-ray",
+  "ifixit": "iFixit teardown 131607",
+  "ti": "TechInsights SM-G988B/DS board photos",
+  "gsma-td": "GSMArena teardown report",
+  "samsung-hm1": "Samsung Newsroom, ISOCELL Bright HM1",
+  "gsma": "GSMArena device page",
+  "wikichip": "WikiChip Exynos 990",
+  "none": "No public source: shape follows general practice"
+ },
+ "groups": {
+  "back": {
+   "parent_id": "back-assembly",
+   "window": [
+    0,
+    0.2
+   ]
+  },
+  "screws": {
+   "parent_id": "fasteners",
+   "window": [
+    0.1,
+    0.3
+   ]
+  },
+  "coil": {
+   "parent_id": "wireless-assembly",
+   "window": [
+    0.18,
+    0.36
+   ]
+  },
+  "ant": {
+   "parent_id": "antenna-speaker-assembly",
+   "window": [
+    0.28,
+    0.48
+   ]
+  },
+  "flex": {
+   "parent_id": "flex-assembly",
+   "window": [
+    0.38,
+    0.56
+   ]
+  },
+  "cam": {
+   "parent_id": "camera-assembly",
+   "window": [
+    0.48,
+    0.66
+   ]
+  },
+  "main": {
+   "parent_id": "logic-assembly",
+   "window": [
+    0.58,
+    0.76
+   ]
+  },
+  "sub": {
+   "parent_id": "lower-assembly",
+   "window": [
+    0.64,
+    0.8
+   ]
+  },
+  "batt": {
+   "parent_id": "battery-assembly",
+   "window": [
+    0.74,
+    0.9
+   ]
+  },
+  "frame": {
+   "parent_id": "chassis",
+   "window": [
+    0,
+    1
+   ]
+  },
+  "display": {
+   "parent_id": "display-module",
+   "window": [
+    0.84,
+    1
+   ]
+  }
+ },
+ "parts": [
+  {
+   "part_id": "back-glass",
+   "part_name": "Rear glass",
+   "system": "enclosure",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 1,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Gorilla Glass 6, 0.6 mm (modelled)",
+   "description": "Closes the phone and lets magnetic and radio fields through, which metal would block.",
+   "note": "Every repair starts here: the panel is glued all the way round and has to be softened with heat.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0038
+   ],
+   "bounds": {
+    "min": [
+     -0.037409,
+     -0.082859,
+     0.002178
+    ],
+    "max": [
+     0.037409,
+     0.082859,
+     0.0044
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     250
+    ],
+    [
+     0,
+     0,
+     330
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 3328
+  },
+  {
+   "part_id": "back-adhesive",
+   "part_name": "Rear glass adhesive",
+   "system": "enclosure",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Pressure-sensitive foam tape",
+   "description": "Bonds the glass to the chassis and carries most of the IP68 water seal.",
+   "note": "Once lifted, the tape cannot be reused.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.0,
+    0.00373
+   ],
+   "bounds": {
+    "min": [
+     -0.0337,
+     -0.07915,
+     0.00368
+    ],
+    "max": [
+     0.0337,
+     0.07915,
+     0.00378
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     238
+    ],
+    [
+     0,
+     0,
+     318
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 416
+  },
+  {
+   "part_id": "back-logo",
+   "part_name": "Rear wordmark",
+   "system": "enclosure",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Vacuum-metallised print",
+   "description": "Brand mark applied to the glass.",
+   "note": "Sits low on the panel, away from the camera island.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    -0.05055,
+    0.004404
+   ],
+   "bounds": {
+    "min": [
+     -0.0126,
+     -0.0529,
+     0.004402
+    ],
+    "max": [
+     0.0126,
+     -0.0482,
+     0.004405
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     250
+    ],
+    [
+     0,
+     0,
+     335
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 12
+  },
+  {
+   "part_id": "camera-island-ring",
+   "part_name": "Camera island frame",
+   "system": "enclosure",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polished aluminium",
+   "description": "Raises the camera glass above the body and takes the impact when the phone lies on its back.",
+   "note": "About 33 by 47 mm. The bump exists because the 108 MP module needs more depth than the 8.8 mm body offers.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.01475,
+    0.05335,
+    0.0053
+   ],
+   "bounds": {
+    "min": [
+     -0.03135,
+     0.0298,
+     0.0039
+    ],
+    "max": [
+     0.00185,
+     0.0769,
+     0.0067
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     270
+    ],
+    [
+     0,
+     0,
+     350
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 960
+  },
+  {
+   "part_id": "island-gasket",
+   "part_name": "Camera island seal",
+   "system": "enclosure",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "none",
+   "material": "Elastomer foam",
+   "description": "Stops dust and water at the camera opening.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.01475,
+    0.05335,
+    0.00373
+   ],
+   "bounds": {
+    "min": [
+     -0.03125,
+     0.0299,
+     0.0036
+    ],
+    "max": [
+     0.00175,
+     0.0768,
+     0.00386
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     258
+    ],
+    [
+     0,
+     0,
+     338
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 416
+  },
+  {
+   "part_id": "camera-glass",
+   "part_name": "Camera cover glass",
+   "system": "camera",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Tinted glass, 0.65 mm (modelled)",
+   "description": "One flat pane protects every rear camera except the periscope, which gets its own window.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.01475,
+    0.05335,
+    0.00623
+   ],
+   "bounds": {
+    "min": [
+     -0.0302,
+     0.03095,
+     0.0059
+    ],
+    "max": [
+     0.0007,
+     0.07575,
+     0.00656
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     290
+    ],
+    [
+     0,
+     0,
+     372
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 3016
+  },
+  {
+   "part_id": "periscope-window",
+   "part_name": "Periscope window",
+   "system": "camera",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Glass in a metal bezel",
+   "description": "Rectangular entrance for the folded telephoto lens.",
+   "note": "The rectangle is the visible giveaway of a prism: a normal lens would need a round hole.",
+   "specs": [],
+   "related": [
+    "tele-prism",
+    "tele-shield"
+   ],
+   "bundle": "shell",
+   "pivot": [
+    -0.0242,
+    0.0399,
+    0.006275
+   ],
+   "bounds": {
+    "min": [
+     -0.027625,
+     0.035325,
+     0.0057
+    ],
+    "max": [
+     -0.020775,
+     0.044475,
+     0.00685
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     302
+    ],
+    [
+     0,
+     0,
+     386
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 468
+  },
+  {
+   "part_id": "space-zoom-mark",
+   "part_name": "Space Zoom 100X mark",
+   "system": "enclosure",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Printed mark",
+   "description": "Names the maximum combined optical and digital zoom.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.00965,
+    0.03745,
+    0.006554
+   ],
+   "bounds": {
+    "min": [
+     -0.0176,
+     0.0352,
+     0.006552
+    ],
+    "max": [
+     -0.0017,
+     0.0397,
+     0.006555
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     290
+    ],
+    [
+     0,
+     0,
+     376
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 12
+  },
+  {
+   "part_id": "camera-lens-rings",
+   "part_name": "Lens trims",
+   "system": "camera",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Anodised aluminium",
+   "description": "Mask stray light between the cover glass and each lens barrel.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.018,
+    0.06,
+    0.0056
+   ],
+   "bounds": {
+    "min": [
+     -0.0275,
+     0.0513,
+     0.00545
+    ],
+    "max": [
+     -0.0049,
+     0.0729,
+     0.00588
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     280
+    ],
+    [
+     0,
+     0,
+     361
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 1440
+  },
+  {
+   "part_id": "flash-lens",
+   "part_name": "Flash lens",
+   "system": "camera",
+   "parent_id": "back-assembly",
+   "group": "back",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Moulded polycarbonate",
+   "description": "Fresnel steps spread the LED light over the wide camera's field of view.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.0069,
+    0.0697,
+    0.00543
+   ],
+   "bounds": {
+    "min": [
+     -0.00875,
+     0.06785,
+     0.0052
+    ],
+    "max": [
+     -0.00505,
+     0.07155,
+     0.00566
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     170
+    ],
+    [
+     0,
+     0,
+     280
+    ],
+    [
+     0,
+     0,
+     361
+    ]
+   ],
+   "window": [
+    0,
+    0.2
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 960
+  },
+  {
+   "part_id": "frame-rail",
+   "part_name": "Side frame",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 1,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Aluminium, polished",
+   "description": "The structural spine. Everything screws or glues to it.",
+   "note": "Outer size 166.9 by 76.0 by 8.8 mm. The openings for keys, SIM, USB-C and the speaker are cut in this model, not painted on.",
+   "specs": [
+    [
+     "Height",
+     "166.9 mm"
+    ],
+    [
+     "Width",
+     "76.0 mm"
+    ],
+    [
+     "Depth",
+     "8.8 mm"
+    ],
+    [
+     "Mass",
+     "222 g"
+    ]
+   ],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bounds": {
+    "min": [
+     -0.038,
+     -0.08345,
+     -0.0029
+    ],
+    "max": [
+     0.038,
+     0.08345,
+     0.0022
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 4664
+  },
+  {
+   "part_id": "antenna-breaks",
+   "part_name": "Antenna breaks",
+   "system": "connectivity",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Injection-moulded polymer",
+   "description": "Split the metal frame into electrically separate sections that can work as antennas.",
+   "note": "Positions follow the bright gaps in the X-ray scan.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bounds": {
+    "min": [
+     -0.038012,
+     -0.083462,
+     -0.0029
+    ],
+    "max": [
+     0.038012,
+     0.083462,
+     0.0022
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 864
+  },
+  {
+   "part_id": "midframe-plate",
+   "part_name": "Midframe plate",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 1,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Die-cast alloy",
+   "description": "Carries the display on one face and the battery and boards on the other, and spreads heat.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.00035,
+    -0.00303
+   ],
+   "bounds": {
+    "min": [
+     -0.03565,
+     -0.0811,
+     -0.00328
+    ],
+    "max": [
+     0.03565,
+     0.0818,
+     -0.00278
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 1640
+  },
+  {
+   "part_id": "battery-well",
+   "part_name": "Battery well walls",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "xray",
+   "material": "Die-cast alloy",
+   "description": "Keep loads away from the soft battery pouch.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    -0.0228,
+    -0.00043
+   ],
+   "bounds": {
+    "min": [
+     -0.0354,
+     -0.0576,
+     -0.00276
+    ],
+    "max": [
+     0.0354,
+     0.012,
+     0.0019
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 176
+  },
+  {
+   "part_id": "screw-bosses",
+   "part_name": "Screw bosses",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "xray",
+   "material": "Threaded alloy inserts",
+   "description": "Threaded posts that receive the internal screws.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bounds": {
+    "min": [
+     -0.032917,
+     -0.076982,
+     -0.00276
+    ],
+    "max": [
+     0.034495,
+     0.078571,
+     0.00145
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 2880
+  },
+  {
+   "part_id": "button-volume",
+   "part_name": "Volume key",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Aluminium",
+   "description": "Rocker for volume.",
+   "note": "On the right when you face the screen. The X-ray shows it at about 20 mm long.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.037325,
+    0.04195,
+    -0.00025
+   ],
+   "bounds": {
+    "min": [
+     -0.03845,
+     0.0319,
+     -0.001125
+    ],
+    "max": [
+     -0.0362,
+     0.052,
+     0.000625
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     -14,
+     0,
+     0
+    ],
+    [
+     -16,
+     0,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 572
+  },
+  {
+   "part_id": "button-power",
+   "part_name": "Side key",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Aluminium",
+   "description": "Power, assistant and camera shortcut.",
+   "note": "The S20 family dropped the separate Bixby key.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.037325,
+    0.0169,
+    -0.00025
+   ],
+   "bounds": {
+    "min": [
+     -0.03845,
+     0.0118,
+     -0.001125
+    ],
+    "max": [
+     -0.0362,
+     0.022,
+     0.000625
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     -14,
+     0,
+     0
+    ],
+    [
+     -16,
+     0,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 572
+  },
+  {
+   "part_id": "side-key-flex",
+   "part_name": "Side key flex",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Polyimide flex with tactile domes",
+   "description": "Turns a key press into an electrical signal.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.03528,
+    0.0318,
+    -0.0002
+   ],
+   "bounds": {
+    "min": [
+     -0.0357,
+     0.011,
+     -0.001
+    ],
+    "max": [
+     -0.03486,
+     0.0526,
+     0.0006
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     12
+    ],
+    [
+     0,
+     0,
+     14
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 48
+  },
+  {
+   "part_id": "sim-tray",
+   "part_name": "SIM and microSD tray",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Aluminium with moulded carrier",
+   "description": "Holds two nano-SIM cards, or one SIM and a microSD card.",
+   "note": "Slides in from the top edge, directly over the reader on the main board.",
+   "specs": [],
+   "related": [
+    "sim-reader",
+    "sim-gasket"
+   ],
+   "bundle": "shell",
+   "pivot": [
+    0.0225,
+    0.067935,
+    -0.000965
+   ],
+   "bounds": {
+    "min": [
+     0.014,
+     0.05245,
+     -0.00228
+    ],
+    "max": [
+     0.031,
+     0.08342,
+     0.00035
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     42,
+     0
+    ],
+    [
+     0,
+     52,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 1004
+  },
+  {
+   "part_id": "sim-gasket",
+   "part_name": "SIM tray seal",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "none",
+   "material": "Silicone",
+   "description": "Seals the tray opening.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0225,
+    0.0803,
+    -0.00095
+   ],
+   "bounds": {
+    "min": [
+     0.0147,
+     0.08,
+     -0.0019
+    ],
+    "max": [
+     0.0303,
+     0.0806,
+     0.0
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 220
+  },
+  {
+   "part_id": "usb-gasket",
+   "part_name": "USB-C seal",
+   "system": "enclosure",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "none",
+   "material": "Silicone",
+   "description": "Seals the port against the frame.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0002,
+    -0.07925,
+    -0.00035
+   ],
+   "bounds": {
+    "min": [
+     -0.0049,
+     -0.0796,
+     -0.0024
+    ],
+    "max": [
+     0.0053,
+     -0.0789,
+     0.0017
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -12,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 416
+  },
+  {
+   "part_id": "speaker-mesh",
+   "part_name": "Speaker mesh",
+   "system": "audio",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "none",
+   "material": "Woven steel",
+   "description": "Lets sound out and keeps dust and water out.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    -0.0186,
+    -0.080425,
+    -0.00035
+   ],
+   "bounds": {
+    "min": [
+     -0.0243,
+     -0.0805,
+     -0.00165
+    ],
+    "max": [
+     -0.0129,
+     -0.08035,
+     0.00095
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -12,
+     0
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 204
+  },
+  {
+   "part_id": "vapor-chamber",
+   "part_name": "Copper vapour chamber",
+   "system": "cooling",
+   "parent_id": "chassis",
+   "group": "frame",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "gsma-td",
+   "material": "Copper, sealed, with wicking structure",
+   "description": "Spreads heat from the processor across the midframe. Water inside evaporates at the hot spot and condenses where it is cooler.",
+   "note": "A teardown confirmed the copper chamber and found no thermal paste on the chipset. Its outline here is an approximation.",
+   "specs": [],
+   "related": [
+    "exynos-990",
+    "midframe-plate"
+   ],
+   "bundle": "shell",
+   "pivot": [
+    0.0145,
+    0.0345,
+    -0.00256
+   ],
+   "bounds": {
+    "min": [
+     -0.003,
+     0.017,
+     -0.00276
+    ],
+    "max": [
+     0.032,
+     0.052,
+     -0.00236
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     12
+    ],
+    [
+     0,
+     0,
+     14
+    ]
+   ],
+   "window": [
+    0,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 664
+  },
+  {
+   "part_id": "display-glass",
+   "part_name": "Front cover glass",
+   "system": "display",
+   "parent_id": "display-module",
+   "group": "display",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Gorilla Glass 6, 0.55 mm (modelled)",
+   "description": "Outer surface you touch, with a slight curve at the long edges.",
+   "note": "",
+   "specs": [],
+   "related": [
+    "touch-layer",
+    "amoled-panel"
+   ],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.0,
+    -0.0039
+   ],
+   "bounds": {
+    "min": [
+     -0.037432,
+     -0.082882,
+     -0.0044
+    ],
+    "max": [
+     0.037432,
+     0.082882,
+     -0.002884
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     -45
+    ],
+    [
+     0,
+     0,
+     -110
+    ],
+    [
+     0,
+     0,
+     -124
+    ]
+   ],
+   "window": [
+    0.84,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 3116
+  },
+  {
+   "part_id": "touch-layer",
+   "part_name": "Touch layer",
+   "system": "display",
+   "parent_id": "display-module",
+   "group": "display",
+   "level": 2,
+   "geometry_status": "schematic",
+   "source_reference": "ifixit",
+   "material": "Transparent electrode mesh",
+   "description": "Senses fingers 240 times a second.",
+   "note": "In the real panel this layer is printed on the OLED stack. It is separated here so you can see it.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.0,
+    -0.0038
+   ],
+   "bounds": {
+    "min": [
+     -0.0356,
+     -0.08035,
+     -0.00382
+    ],
+    "max": [
+     0.0356,
+     0.08035,
+     -0.00378
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     -45
+    ],
+    [
+     0,
+     0,
+     -95
+    ],
+    [
+     0,
+     0,
+     -107
+    ]
+   ],
+   "window": [
+    0.84,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 320
+  },
+  {
+   "part_id": "amoled-panel",
+   "part_name": "AMOLED panel",
+   "system": "display",
+   "parent_id": "display-module",
+   "group": "display",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "OLED on flexible substrate",
+   "description": "Every pixel makes its own light, so black pixels are simply off.",
+   "note": "6.9 inches, 3200 by 1440, about 511 pixels per inch.",
+   "specs": [
+    [
+     "Diagonal",
+     "6.9 in"
+    ],
+    [
+     "Resolution",
+     "3200 × 1440"
+    ],
+    [
+     "Refresh",
+     "60 Hz QHD+, 120 Hz FHD+"
+    ],
+    [
+     "HDR",
+     "HDR10+"
+    ]
+   ],
+   "related": [
+    "display-glass",
+    "touch-layer",
+    "display-copper",
+    "display-flex"
+   ],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.0,
+    -0.00369
+   ],
+   "bounds": {
+    "min": [
+     -0.0356,
+     -0.08035,
+     -0.00376
+    ],
+    "max": [
+     0.0356,
+     0.08035,
+     -0.00362
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     -45
+    ],
+    [
+     0,
+     0,
+     -82
+    ],
+    [
+     0,
+     0,
+     -92
+    ]
+   ],
+   "window": [
+    0.84,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 320
+  },
+  {
+   "part_id": "display-cushion",
+   "part_name": "Light-blocking cushion",
+   "system": "display",
+   "parent_id": "display-module",
+   "group": "display",
+   "level": 2,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Black foam laminate",
+   "description": "Absorbs shock and stops light leaking through the panel.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.0,
+    -0.00354
+   ],
+   "bounds": {
+    "min": [
+     -0.0348,
+     -0.07955,
+     -0.0036
+    ],
+    "max": [
+     0.0348,
+     0.07955,
+     -0.00348
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     -45
+    ],
+    [
+     0,
+     0,
+     -69
+    ],
+    [
+     0,
+     0,
+     -77
+    ]
+   ],
+   "window": [
+    0.84,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 434
+  },
+  {
+   "part_id": "display-copper",
+   "part_name": "Copper backing",
+   "system": "display",
+   "parent_id": "display-module",
+   "group": "display",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Copper foil",
+   "description": "Shields the panel electrically and spreads its heat.",
+   "note": "The bright copper sheet is the first thing you see when the display comes off.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.0,
+    0.000325,
+    -0.00343
+   ],
+   "bounds": {
+    "min": [
+     -0.0344,
+     -0.07915,
+     -0.00346
+    ],
+    "max": [
+     0.0344,
+     0.0798,
+     -0.0034
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     -45
+    ],
+    [
+     0,
+     0,
+     -58
+    ],
+    [
+     0,
+     0,
+     -64
+    ]
+   ],
+   "window": [
+    0.84,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 792
+  },
+  {
+   "part_id": "fingerprint-sensor",
+   "part_name": "Ultrasonic fingerprint sensor",
+   "system": "display",
+   "parent_id": "display-module",
+   "group": "display",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Piezoelectric film with flex",
+   "description": "Reads the ridges of a finger with sound waves through the glass.",
+   "note": "Position and outline are approximate.",
+   "specs": [],
+   "related": [],
+   "bundle": "shell",
+   "pivot": [
+    0.004393,
+    -0.045025,
+    -0.003375
+   ],
+   "bounds": {
+    "min": [
+     -0.0045,
+     -0.05305,
+     -0.00346
+    ],
+    "max": [
+     0.013285,
+     -0.037,
+     -0.00329
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     -45
+    ],
+    [
+     0,
+     0,
+     -48
+    ],
+    [
+     0,
+     0,
+     -52
+    ]
+   ],
+   "window": [
+    0.84,
+    1
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 172
+  },
+  {
+   "part_id": "display-flex",
+   "part_name": "Display flex",
+   "system": "display",
+   "parent_id": "flex-assembly",
+   "group": "flex",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polyimide flex",
+   "description": "Carries image data from the main board, over the battery, to the panel.",
+   "note": "Marked AMB687TZ01 on the real part. The display is attached by this single cable.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.011699,
+    -0.018003,
+    0.002455
+   ],
+   "bounds": {
+    "min": [
+     -0.020197,
+     -0.060407,
+     0.0019
+    ],
+    "max": [
+     -0.0032,
+     0.0244,
+     0.003009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     92
+    ],
+    [
+     0,
+     0,
+     150
+    ],
+    [
+     0,
+     0,
+     172
+    ]
+   ],
+   "window": [
+    0.38,
+    0.56
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 416
+  },
+  {
+   "part_id": "display-driver-flex",
+   "part_name": "Display driver board",
+   "system": "display",
+   "parent_id": "flex-assembly",
+   "group": "flex",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Flex circuit with touch controller",
+   "description": "Hosts the touch controller and power parts for the panel.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0175,
+    -0.0635,
+    0.00191
+   ],
+   "bounds": {
+    "min": [
+     -0.0285,
+     -0.0678,
+     0.00162
+    ],
+    "max": [
+     -0.0065,
+     -0.0592,
+     0.0022
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     92
+    ],
+    [
+     0,
+     0,
+     138
+    ],
+    [
+     0,
+     0,
+     160
+    ]
+   ],
+   "window": [
+    0.38,
+    0.56
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 312
+  },
+  {
+   "part_id": "battery-cell",
+   "part_name": "Battery, 5000 mAh",
+   "system": "power",
+   "parent_id": "battery-assembly",
+   "group": "batt",
+   "level": 1,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Lithium-ion pouch",
+   "description": "Stores 19.30 Wh at a nominal 3.86 V.",
+   "note": "Model EB-BG988ABY. The X-ray gives a footprint of about 62 by 66 mm.",
+   "specs": [
+    [
+     "Typical capacity",
+     "5000 mAh"
+    ],
+    [
+     "Energy",
+     "19.30 Wh"
+    ],
+    [
+     "Rated capacity",
+     "4855 mAh"
+    ],
+    [
+     "Voltage",
+     "3.86 V"
+    ],
+    [
+     "Model",
+     "EB-BG988ABY"
+    ]
+   ],
+   "related": [
+    "battery-pcm",
+    "battery-connector",
+    "wireless-coil",
+    "pca9468"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0006,
+    -0.0226,
+    2.5e-05
+   ],
+   "bounds": {
+    "min": [
+     -0.0304,
+     -0.0558,
+     -0.00255
+    ],
+    "max": [
+     0.0316,
+     0.0106,
+     0.0026
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     22
+    ],
+    [
+     0,
+     0,
+     24
+    ],
+    [
+     0,
+     0,
+     24
+    ]
+   ],
+   "window": [
+    0.74,
+    0.9
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 556
+  },
+  {
+   "part_id": "battery-adhesive",
+   "part_name": "Battery adhesive",
+   "system": "power",
+   "parent_id": "battery-assembly",
+   "group": "batt",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Double-sided film",
+   "description": "Holds the cell in its well.",
+   "note": "iFixit needed isopropyl alcohol and a suction cup to break it.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.001,
+    -0.023,
+    -0.00266
+   ],
+   "bounds": {
+    "min": [
+     -0.024,
+     -0.052,
+     -0.00272
+    ],
+    "max": [
+     0.026,
+     0.006,
+     -0.0026
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     22
+    ],
+    [
+     0,
+     0,
+     15
+    ],
+    [
+     0,
+     0,
+     15
+    ]
+   ],
+   "window": [
+    0.74,
+    0.9
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 24
+  },
+  {
+   "part_id": "battery-pcm",
+   "part_name": "Battery protection circuit",
+   "system": "power",
+   "parent_id": "battery-assembly",
+   "group": "batt",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Circuit board under tape",
+   "description": "Cuts the cell off if voltage, current or temperature leave the safe range.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0006,
+    0.01225,
+    -0.00017
+   ],
+   "bounds": {
+    "min": [
+     -0.0296,
+     0.0109,
+     -0.0016
+    ],
+    "max": [
+     0.0308,
+     0.0136,
+     0.00126
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     22
+    ],
+    [
+     0,
+     9,
+     24
+    ],
+    [
+     0,
+     10,
+     24
+    ]
+   ],
+   "window": [
+    0.74,
+    0.9
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 192
+  },
+  {
+   "part_id": "battery-connector",
+   "part_name": "Battery connector",
+   "system": "power",
+   "parent_id": "flex-assembly",
+   "group": "flex",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polyimide flex, gold contacts",
+   "description": "Links the battery to the main board.",
+   "note": "Disconnect this first in any real repair.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.023744,
+    0.016669,
+    0.001621
+   ],
+   "bounds": {
+    "min": [
+     -0.028028,
+     0.011738,
+     0.0012
+    ],
+    "max": [
+     -0.019459,
+     0.0216,
+     0.002042
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     92
+    ],
+    [
+     0,
+     0,
+     144
+    ],
+    [
+     0,
+     0,
+     156
+    ]
+   ],
+   "window": [
+    0.38,
+    0.56
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 232
+  },
+  {
+   "part_id": "wireless-coil",
+   "part_name": "Wireless charging coil",
+   "system": "power",
+   "parent_id": "wireless-assembly",
+   "group": "coil",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Copper",
+   "description": "Receives up to 15 W from a charging pad and can send power to another device.",
+   "note": "Concentric turns are clearly visible in the X-ray.",
+   "specs": [
+    [
+     "Wireless charging",
+     "up to 15 W"
+    ]
+   ],
+   "related": [
+    "coil-ferrite-sheet",
+    "s2miw04",
+    "nfc-mst-coil"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0008,
+    -0.0024,
+    0.00314
+   ],
+   "bounds": {
+    "min": [
+     -0.012728,
+     -0.016069,
+     0.00306
+    ],
+    "max": [
+     0.01461,
+     0.010987,
+     0.00322
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     135
+    ],
+    [
+     0,
+     0,
+     207
+    ],
+    [
+     0,
+     0,
+     272
+    ]
+   ],
+   "window": [
+    0.18,
+    0.36
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 4932
+  },
+  {
+   "part_id": "nfc-mst-coil",
+   "part_name": "NFC and MST coil",
+   "system": "connectivity",
+   "parent_id": "wireless-assembly",
+   "group": "coil",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "xray",
+   "material": "Copper",
+   "description": "Outer loop for contactless payment and pairing.",
+   "note": "The X-ray shows a second outer coil. Its split between NFC and MST is our reading.",
+   "specs": [],
+   "related": [
+    "nfc-sen4xs2",
+    "mst-s2mis0a"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0008,
+    -0.004,
+    0.00311
+   ],
+   "bounds": {
+    "min": [
+     -0.020607,
+     -0.025629,
+     0.00306
+    ],
+    "max": [
+     0.02265,
+     0.017186,
+     0.00316
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     135
+    ],
+    [
+     0,
+     0,
+     201
+    ],
+    [
+     0,
+     0,
+     263
+    ]
+   ],
+   "window": [
+    0.18,
+    0.36
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 3140
+  },
+  {
+   "part_id": "coil-ferrite-sheet",
+   "part_name": "Ferrite sheet",
+   "system": "power",
+   "parent_id": "wireless-assembly",
+   "group": "coil",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Soft magnetic composite",
+   "description": "Guides the magnetic field into the coil and away from the battery.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.00125,
+    -0.019,
+    0.002985
+   ],
+   "bounds": {
+    "min": [
+     -0.024,
+     -0.058,
+     0.00294
+    ],
+    "max": [
+     0.0265,
+     0.02,
+     0.00303
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     135
+    ],
+    [
+     0,
+     0,
+     193
+    ],
+    [
+     0,
+     0,
+     255
+    ]
+   ],
+   "window": [
+    0.18,
+    0.36
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 524
+  },
+  {
+   "part_id": "coil-cover-sheet",
+   "part_name": "Coil cover sheet",
+   "system": "cooling",
+   "parent_id": "wireless-assembly",
+   "group": "coil",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Graphite-coloured laminate",
+   "description": "Protects the coils and spreads heat towards the rear glass.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.00125,
+    -0.019,
+    0.0033
+   ],
+   "bounds": {
+    "min": [
+     -0.024,
+     -0.058,
+     0.00324
+    ],
+    "max": [
+     0.0265,
+     0.02,
+     0.00336
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     135
+    ],
+    [
+     0,
+     0,
+     217
+    ],
+    [
+     0,
+     0,
+     282
+    ]
+   ],
+   "window": [
+    0.18,
+    0.36
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 584
+  },
+  {
+   "part_id": "sub-board",
+   "part_name": "USB sub-board",
+   "system": "connectivity",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 1,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Multilayer circuit board",
+   "description": "Separate small board for the port, so a worn connector does not mean a new main board.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0119,
+    -0.0692,
+    5e-05
+   ],
+   "bounds": {
+    "min": [
+     -0.0086,
+     -0.0808,
+     -0.0003
+    ],
+    "max": [
+     0.0324,
+     -0.0576,
+     0.0004
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     0,
+     46
+    ],
+    [
+     0,
+     0,
+     46
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 180
+  },
+  {
+   "part_id": "sub-board-passives",
+   "part_name": "Sub-board passives",
+   "system": "connectivity",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "ifixit",
+   "material": "Ceramic capacitors and resistors",
+   "description": "Filter and decouple the supply lines.",
+   "note": "Placement is representative, not a copy of the real board.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.012725,
+    -0.072243,
+    0.000725
+   ],
+   "bounds": {
+    "min": [
+     -0.005825,
+     -0.08031,
+     0.0004
+    ],
+    "max": [
+     0.031275,
+     -0.064175,
+     0.00105
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     0,
+     46
+    ],
+    [
+     0,
+     0,
+     46
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 3240
+  },
+  {
+   "part_id": "sub-board-ics",
+   "part_name": "Sub-board chips",
+   "system": "connectivity",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Silicon in moulded packages",
+   "description": "Port protection and radio front-end parts.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0193,
+    -0.0716,
+    0.0007
+   ],
+   "bounds": {
+    "min": [
+     0.0112,
+     -0.0774,
+     0.0004
+    ],
+    "max": [
+     0.0274,
+     -0.0658,
+     0.001
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     0,
+     46
+    ],
+    [
+     0,
+     0,
+     53
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 132
+  },
+  {
+   "part_id": "sub-connectors",
+   "part_name": "Sub-board connectors",
+   "system": "connectivity",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polymer with gold contacts",
+   "description": "Mate with the main and antenna flexes.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0064,
+    -0.0622,
+    0.00087
+   ],
+   "bounds": {
+    "min": [
+     -0.004,
+     -0.0638,
+     0.0004
+    ],
+    "max": [
+     0.0168,
+     -0.0606,
+     0.00134
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     0,
+     46
+    ],
+    [
+     0,
+     0,
+     53
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 672
+  },
+  {
+   "part_id": "mic-bottom",
+   "part_name": "Main microphone",
+   "system": "audio",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "MEMS sensor in a metal can",
+   "description": "Picks up your voice during calls.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0093,
+    -0.0785,
+    0.00091
+   ],
+   "bounds": {
+    "min": [
+     0.008,
+     -0.0804,
+     0.0004
+    ],
+    "max": [
+     0.0106,
+     -0.0766,
+     0.00142
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     0,
+     51
+    ],
+    [
+     0,
+     0,
+     55
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 112
+  },
+  {
+   "part_id": "usb-c-shell",
+   "part_name": "USB-C receptacle",
+   "system": "power",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Stainless steel",
+   "description": "Charging at up to 45 W, USB 3.2 data and wired audio.",
+   "note": "There is no headphone jack.",
+   "specs": [
+    [
+     "Wired charging",
+     "up to 45 W"
+    ],
+    [
+     "Data",
+     "USB 3.2"
+    ]
+   ],
+   "related": [
+    "sub-board",
+    "usb-c-contacts",
+    "main-flex"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0002,
+    -0.0782,
+    -0.00035
+   ],
+   "bounds": {
+    "min": [
+     -0.0064,
+     -0.0824,
+     -0.00193
+    ],
+    "max": [
+     0.0068,
+     -0.074,
+     0.00123
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     -12,
+     46
+    ],
+    [
+     0,
+     -26,
+     46
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 644
+  },
+  {
+   "part_id": "usb-c-tongue",
+   "part_name": "USB-C tongue",
+   "system": "power",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "none",
+   "material": "Glass-filled polymer",
+   "description": "Carries the contacts in the middle of the port.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0002,
+    -0.0783,
+    -0.00035
+   ],
+   "bounds": {
+    "min": [
+     -0.0031,
+     -0.0814,
+     -0.0007
+    ],
+    "max": [
+     0.0035,
+     -0.0752,
+     -0.0
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     -12,
+     46
+    ],
+    [
+     0,
+     -13,
+     46
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "usb-c-contacts",
+   "part_name": "USB-C contacts",
+   "system": "power",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "none",
+   "material": "Gold-plated copper alloy",
+   "description": "Two mirrored rows of twelve, which is why the plug works both ways up.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0002,
+    -0.0782,
+    -0.00035
+   ],
+   "bounds": {
+    "min": [
+     -0.002675,
+     -0.081,
+     -0.00074
+    ],
+    "max": [
+     0.003075,
+     -0.0754,
+     4e-05
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     -12,
+     46
+    ],
+    [
+     0,
+     -13,
+     53
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 288
+  },
+  {
+   "part_id": "main-flex",
+   "part_name": "Main to sub flex",
+   "system": "connectivity",
+   "parent_id": "flex-assembly",
+   "group": "flex",
+   "level": 1,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polyimide flex",
+   "description": "Joins the main board and the sub-board across the battery.",
+   "note": "The real cable carries the REV04 and SUB markings reproduced here.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.00745,
+    -0.02015,
+    0.002232
+   ],
+   "bounds": {
+    "min": [
+     -0.0039,
+     -0.0637,
+     0.00142
+    ],
+    "max": [
+     0.0188,
+     0.0234,
+     0.003044
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     92
+    ],
+    [
+     0,
+     0,
+     158
+    ],
+    [
+     0,
+     0,
+     182
+    ]
+   ],
+   "window": [
+    0.38,
+    0.56
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 476
+  },
+  {
+   "part_id": "antenna-flex",
+   "part_name": "Antenna flex",
+   "system": "connectivity",
+   "parent_id": "flex-assembly",
+   "group": "flex",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Shielded flex",
+   "description": "Takes radio signals to the lower antennas. It does the job coaxial cables did in older phones.",
+   "note": "No separate coaxial cable could be confirmed for this version, so none is modelled.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.02131,
+    -0.020336,
+    0.002223
+   ],
+   "bounds": {
+    "min": [
+     0.011383,
+     -0.0638,
+     0.0014
+    ],
+    "max": [
+     0.031237,
+     0.023127,
+     0.003045
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     92
+    ],
+    [
+     0,
+     0,
+     154
+    ],
+    [
+     0,
+     0,
+     177
+    ]
+   ],
+   "window": [
+    0.38,
+    0.56
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 476
+  },
+  {
+   "part_id": "main-board",
+   "part_name": "Main board",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 1,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Multilayer circuit board",
+   "description": "Carries the processor, memory, modem and power management.",
+   "note": "The outline follows the SM-G988B/DS board photos, including the bays for the cameras and earpiece.",
+   "specs": [],
+   "related": [
+    "exynos-990",
+    "rf-board",
+    "main-flex",
+    "camera-bracket"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0,
+    0.04865,
+    -0.00055
+   ],
+   "bounds": {
+    "min": [
+     -0.033,
+     0.0178,
+     -0.0009
+    ],
+    "max": [
+     0.033,
+     0.0795,
+     -0.0002
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     72
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 612
+  },
+  {
+   "part_id": "lpddr5-pop",
+   "part_name": "LPDDR5 memory, 12 GB",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Stacked DRAM package",
+   "description": "Working memory, soldered directly on top of the processor.",
+   "note": "Part K3LK4K40BM-BGCN. Stacking keeps the data path a few millimetres long.",
+   "specs": [
+    [
+     "Capacity",
+     "12 GB"
+    ],
+    [
+     "Data rate",
+     "up to 5500 Mb/s"
+    ],
+    [
+     "Part",
+     "K3LK4K40BM-BGCN"
+    ]
+   ],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0172,
+    0.0387,
+    -0.001795
+   ],
+   "bounds": {
+    "min": [
+     0.01085,
+     0.032,
+     -0.00207
+    ],
+    "max": [
+     0.02355,
+     0.0454,
+     -0.00152
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     50
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "soc-solder-balls",
+   "part_name": "Package-on-package balls",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Tin-silver-copper solder",
+   "description": "Connect the memory package to the processor package.",
+   "note": "Ball count is illustrative.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0172,
+    0.0387,
+    -0.00137
+   ],
+   "bounds": {
+    "min": [
+     0.01111,
+     0.032285,
+     -0.0015
+    ],
+    "max": [
+     0.02329,
+     0.045115,
+     -0.00124
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     57
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 7872
+  },
+  {
+   "part_id": "exynos-990",
+   "part_name": "Exynos 990",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "7 nm EUV silicon",
+   "description": "Runs everything: CPU, GPU, neural unit, image processor.",
+   "note": "The die measures 10.74 by 8.55 mm. Snapdragon versions of the phone use a different chip and board.",
+   "specs": [
+    [
+     "Process",
+     "7 nm LPP EUV"
+    ],
+    [
+     "CPU",
+     "2 M5, 2 Cortex-A76, 4 Cortex-A55"
+    ],
+    [
+     "GPU",
+     "Mali-G77 MP11"
+    ],
+    [
+     "Die",
+     "10.74 × 8.55 mm"
+    ]
+   ],
+   "related": [
+    "lpddr5-pop",
+    "ufs-storage",
+    "modem-5123",
+    "vapor-chamber"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0172,
+    0.0387,
+    -0.00119
+   ],
+   "bounds": {
+    "min": [
+     0.01085,
+     0.032,
+     -0.00148
+    ],
+    "max": [
+     0.02355,
+     0.0454,
+     -0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     64
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 88
+  },
+  {
+   "part_id": "modem-5123",
+   "part_name": "Exynos Modem 5123",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "7 nm silicon",
+   "description": "Handles 5G, LTE and older networks. It is a separate chip from the processor.",
+   "note": "",
+   "specs": [
+    [
+     "Networks",
+     "5G sub-6 GHz, LTE"
+    ]
+   ],
+   "related": [
+    "rf-5510",
+    "exynos-990",
+    "antenna-bottom"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0097,
+    0.0247,
+    -0.001375
+   ],
+   "bounds": {
+    "min": [
+     0.0052,
+     0.0202,
+     -0.00185
+    ],
+    "max": [
+     0.0142,
+     0.0292,
+     -0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     63
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "ufs-storage",
+   "part_name": "UFS 3.0 storage, 128 GB",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Stacked NAND package",
+   "description": "Keeps the system, apps and photos.",
+   "note": "Part KLUDG4UHDB-B2D1.",
+   "specs": [
+    [
+     "Capacity",
+     "128 GB"
+    ],
+    [
+     "Standard",
+     "UFS 3.0"
+    ],
+    [
+     "Part",
+     "KLUDG4UHDB-B2D1"
+    ]
+   ],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0216,
+    0.0246,
+    -0.001375
+   ],
+   "bounds": {
+    "min": [
+     0.0151,
+     0.0191,
+     -0.00185
+    ],
+    "max": [
+     0.0281,
+     0.0301,
+     -0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     63
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "max77705",
+   "part_name": "MAX77705 interface PMIC",
+   "system": "power",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Manages USB-C and charging.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.024,
+    0.0216,
+    -0.0012
+   ],
+   "bounds": {
+    "min": [
+     -0.0261,
+     0.0195,
+     -0.0015
+    ],
+    "max": [
+     -0.0219,
+     0.0237,
+     -0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     63
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "pca9468",
+   "part_name": "PCA9468 fast charger",
+   "system": "power",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Halves the voltage and doubles the current close to the battery, so less heat is made in the cable.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.014,
+    0.0216,
+    -0.00115
+   ],
+   "bounds": {
+    "min": [
+     -0.0153,
+     0.02015,
+     -0.0014
+    ],
+    "max": [
+     -0.0127,
+     0.02305,
+     -0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     63
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "s2bb246",
+   "part_name": "S2BB246 converter",
+   "system": "power",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "DC to DC conversion.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0274,
+    0.0358,
+    -0.00115
+   ],
+   "bounds": {
+    "min": [
+     0.0261,
+     0.0345,
+     -0.0014
+    ],
+    "max": [
+     0.0287,
+     0.0371,
+     -0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     63
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "sm5800-main",
+   "part_name": "SM 5800 supply modulator",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Feeds the radio amplifiers only as much voltage as the signal needs.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0274,
+    0.0404,
+    -0.00115
+   ],
+   "bounds": {
+    "min": [
+     0.026,
+     0.0391,
+     -0.0014
+    ],
+    "max": [
+     0.0288,
+     0.0417,
+     -0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     63
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "cs35l40-main",
+   "part_name": "CS35L40 amplifier",
+   "system": "audio",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Boosted amplifier for a loudspeaker.",
+   "note": "One of two on the Exynos boards.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0048,
+    0.0499,
+    -0.001125
+   ],
+   "bounds": {
+    "min": [
+     0.00355,
+     0.04845,
+     -0.00135
+    ],
+    "max": [
+     0.00605,
+     0.05135,
+     -0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     63
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "wifi-bt",
+   "part_name": "Wi-Fi and Bluetooth module",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Shielded module",
+   "description": "Wi-Fi 6 and Bluetooth 5.0 in one package.",
+   "note": "Made by Samsung Electro-Mechanics.",
+   "specs": [
+    [
+     "Wi-Fi",
+     "802.11ax"
+    ],
+    [
+     "Bluetooth",
+     "5.0"
+    ]
+   ],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.026,
+    0.0604,
+    0.0003
+   ],
+   "bounds": {
+    "min": [
+     0.0218,
+     0.0556,
+     -0.0002
+    ],
+    "max": [
+     0.0302,
+     0.0652,
+     0.0008
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     79
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "fem-qm78078",
+   "part_name": "QM78078 front end",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Multi-chip module",
+   "description": "Amplifies and filters cellular signals.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0276,
+    0.073,
+    0.00015
+   ],
+   "bounds": {
+    "min": [
+     0.0253,
+     0.071,
+     -0.0002
+    ],
+    "max": [
+     0.0299,
+     0.075,
+     0.0005
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     79
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "pam-452",
+   "part_name": "452 power amplifier",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Multi-chip module",
+   "description": "Radio transmit amplifier.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0206,
+    0.073,
+    0.00015
+   ],
+   "bounds": {
+    "min": [
+     0.019,
+     0.071,
+     -0.0002
+    ],
+    "max": [
+     0.0222,
+     0.075,
+     0.0005
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     79
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "pmic-5203",
+   "part_name": "Shannon 5203 PMIC",
+   "system": "power",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Supplies system rails.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0175,
+    0.0474,
+    0.0001
+   ],
+   "bounds": {
+    "min": [
+     0.0155,
+     0.0454,
+     -0.0002
+    ],
+    "max": [
+     0.0195,
+     0.0494,
+     0.0004
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     79
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "pmic-5311",
+   "part_name": "Shannon 5311 PMIC",
+   "system": "power",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Supplies system rails.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0114,
+    0.03,
+    0.0001
+   ],
+   "bounds": {
+    "min": [
+     0.0089,
+     0.0275,
+     -0.0002
+    ],
+    "max": [
+     0.0139,
+     0.0325,
+     0.0004
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     79
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "pmic-5200a",
+   "part_name": "Shannon 5200A PMIC",
+   "system": "power",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Supplies system rails.",
+   "note": "Sits behind the processor, on the other side of the board.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0228,
+    0.0286,
+    0.0001
+   ],
+   "bounds": {
+    "min": [
+     0.02005,
+     0.02585,
+     -0.0002
+    ],
+    "max": [
+     0.02555,
+     0.03135,
+     0.0004
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     79
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "gnss-bcm47755",
+   "part_name": "BCM47755 GNSS hub",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Dual-frequency satellite positioning.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0064,
+    0.055,
+    0.0001
+   ],
+   "bounds": {
+    "min": [
+     -0.0085,
+     0.0525,
+     -0.0002
+    ],
+    "max": [
+     -0.0043,
+     0.0575,
+     0.0004
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     79
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "pmic-cam-b03",
+   "part_name": "S2MPB03 camera PMIC",
+   "system": "camera",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Clean supply rails for the cameras.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.018,
+    0.0252,
+    5e-05
+   ],
+   "bounds": {
+    "min": [
+     -0.0195,
+     0.0237,
+     -0.0002
+    ],
+    "max": [
+     -0.0165,
+     0.0267,
+     0.0003
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     79
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "pmic-cam-b02",
+   "part_name": "S2MPB02 camera PMIC",
+   "system": "camera",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Clean supply rails for the cameras.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0086,
+    0.0246,
+    5e-05
+   ],
+   "bounds": {
+    "min": [
+     -0.0102,
+     0.023,
+     -0.0002
+    ],
+    "max": [
+     -0.007,
+     0.0262,
+     0.0003
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     79
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "main-passives-front",
+   "part_name": "Passives, display side",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "ti",
+   "material": "Ceramic capacitors and resistors",
+   "description": "Decouple the supply next to each chip.",
+   "note": "Placement is representative, not a copy of the real board.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.000175,
+    0.04868,
+    -0.001225
+   ],
+   "bounds": {
+    "min": [
+     -0.032075,
+     0.0183,
+     -0.00155
+    ],
+    "max": [
+     0.032425,
+     0.07906,
+     -0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     72
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 11880
+  },
+  {
+   "part_id": "main-passives-back",
+   "part_name": "Passives, rear side",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "ti",
+   "material": "Ceramic capacitors and resistors",
+   "description": "Decouple the supply next to each chip.",
+   "note": "Placement is representative, not a copy of the real board.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    7.5e-05,
+    0.048463,
+    0.000125
+   ],
+   "bounds": {
+    "min": [
+     -0.03236,
+     0.0183,
+     -0.0002
+    ],
+    "max": [
+     0.03251,
+     0.078625,
+     0.00045
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     72
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 11880
+  },
+  {
+   "part_id": "main-connectors",
+   "part_name": "Board connectors",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Polymer with gold contacts",
+   "description": "Sockets for cameras and stacked boards.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0088,
+    0.03905,
+    -0.000525
+   ],
+   "bounds": {
+    "min": [
+     -0.025,
+     0.0255,
+     -0.00158
+    ],
+    "max": [
+     0.0074,
+     0.0526,
+     0.00053
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     72
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 1260
+  },
+  {
+   "part_id": "sim-reader",
+   "part_name": "SIM and microSD reader",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Pressed steel cage",
+   "description": "Contacts for the cards in the tray.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0225,
+    0.063,
+    -0.00172
+   ],
+   "bounds": {
+    "min": [
+     0.0135,
+     0.0482,
+     -0.00252
+    ],
+    "max": [
+     0.0315,
+     0.0778,
+     -0.00092
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     60
+    ],
+    [
+     0,
+     0,
+     58
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 2550
+  },
+  {
+   "part_id": "board-interposer",
+   "part_name": "Board interposer",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ti",
+   "material": "Circuit frame with plated vias",
+   "description": "Spacer that joins two boards electrically and leaves room for parts between them.",
+   "note": "The rows of vias are visible along the edges in the TechInsights photos.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.01665,
+    0.0355,
+    0.00039
+   ],
+   "bounds": {
+    "min": [
+     0.0013,
+     0.018,
+     -0.00012
+    ],
+    "max": [
+     0.032,
+     0.053,
+     0.0009
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     80
+    ],
+    [
+     0,
+     0,
+     86
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 96
+  },
+  {
+   "part_id": "rf-board",
+   "part_name": "Radio board",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Multilayer circuit board",
+   "description": "Second storey of the board stack, dedicated to 5G radio.",
+   "note": "Stacking boards freed the area that the large battery and cameras take.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.01665,
+    0.0355,
+    0.001225
+   ],
+   "bounds": {
+    "min": [
+     0.0013,
+     0.018,
+     0.00095
+    ],
+    "max": [
+     0.032,
+     0.053,
+     0.0015
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     100
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "rf-5510",
+   "part_name": "Exynos RF 5510 transceiver",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Converts between radio frequencies and data for the modem.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0192,
+    0.039,
+    0.001875
+   ],
+   "bounds": {
+    "min": [
+     0.0152,
+     0.0354,
+     0.0015
+    ],
+    "max": [
+     0.0232,
+     0.0426,
+     0.00225
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     108
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "afem-9130",
+   "part_name": "AFEM-9130 front end",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Multi-chip module",
+   "description": "Filters and amplifies many cellular bands at once.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0184,
+    0.0302,
+    0.0019
+   ],
+   "bounds": {
+    "min": [
+     0.0139,
+     0.0265,
+     0.0015
+    ],
+    "max": [
+     0.0229,
+     0.0339,
+     0.0023
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     108
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "fem-murata",
+   "part_name": "Murata front end",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Multi-chip module",
+   "description": "Filters and amplifies cellular bands.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0282,
+    0.0334,
+    0.0019
+   ],
+   "bounds": {
+    "min": [
+     0.0255,
+     0.0294,
+     0.0015
+    ],
+    "max": [
+     0.0309,
+     0.0374,
+     0.0023
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     108
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "sky77365",
+   "part_name": "SKY77365 amplifier",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Multi-chip module",
+   "description": "Transmit amplifier for older networks.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.028,
+    0.0272,
+    0.00185
+   ],
+   "bounds": {
+    "min": [
+     0.0258,
+     0.0257,
+     0.0015
+    ],
+    "max": [
+     0.0302,
+     0.0287,
+     0.0022
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     108
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "s2miw04",
+   "part_name": "S2MIW04 wireless power receiver",
+   "system": "power",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Rectifies the current from the charging coil.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0074,
+    0.0262,
+    0.001775
+   ],
+   "bounds": {
+    "min": [
+     0.0057,
+     0.0242,
+     0.0015
+    ],
+    "max": [
+     0.0091,
+     0.0282,
+     0.00205
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     108
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "sm5800-rf",
+   "part_name": "SM 5800 modulators, pair",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Envelope tracking for the 5G amplifiers.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.021,
+    0.0494,
+    0.00175
+   ],
+   "bounds": {
+    "min": [
+     0.0174,
+     0.0479,
+     0.0015
+    ],
+    "max": [
+     0.0246,
+     0.0509,
+     0.002
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     108
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "nfc-sen4xs2",
+   "part_name": "SEN4XS2 NFC module",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Contactless radio with a secure element for payment keys.",
+   "note": "Snapdragon versions use an NXP part instead.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0072,
+    0.0263,
+    0.000725
+   ],
+   "bounds": {
+    "min": [
+     0.0056,
+     0.0238,
+     0.0005
+    ],
+    "max": [
+     0.0088,
+     0.0288,
+     0.00095
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     93
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "cs35l40-rf",
+   "part_name": "CS35L40 amplifier, second",
+   "system": "audio",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Drives the second channel of the stereo pair.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0146,
+    0.024,
+    0.00074
+   ],
+   "bounds": {
+    "min": [
+     0.01335,
+     0.02255,
+     0.00053
+    ],
+    "max": [
+     0.01585,
+     0.02545,
+     0.00095
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     93
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "mst-s2mis0a",
+   "part_name": "S2MIS0A MST driver",
+   "system": "power",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Emulates a magnetic card swipe.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0108,
+    0.0302,
+    0.00074
+   ],
+   "bounds": {
+    "min": [
+     0.0096,
+     0.029,
+     0.00053
+    ],
+    "max": [
+     0.012,
+     0.0314,
+     0.00095
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     93
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "haptic-cs40l25",
+   "part_name": "CS40L25 haptic driver",
+   "system": "audio",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Silicon",
+   "description": "Shapes the drive signal so vibrations start and stop crisply.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0217,
+    0.023,
+    0.00074
+   ],
+   "bounds": {
+    "min": [
+     0.0204,
+     0.0216,
+     0.00053
+    ],
+    "max": [
+     0.023,
+     0.0244,
+     0.00095
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     93
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "rf-passives",
+   "part_name": "Radio board passives",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "ti",
+   "material": "Ceramic capacitors and inductors",
+   "description": "Match and filter radio lines.",
+   "note": "Placement is representative.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.017108,
+    0.035425,
+    0.001825
+   ],
+   "bounds": {
+    "min": [
+     0.00264,
+     0.018475,
+     0.0015
+    ],
+    "max": [
+     0.031575,
+     0.052375,
+     0.00215
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     100
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 3240
+  },
+  {
+   "part_id": "rf-connectors",
+   "part_name": "Radio board sockets",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polymer with gold contacts",
+   "description": "Mate with the main and antenna flexes.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.01505,
+    0.021775,
+    0.001915
+   ],
+   "bounds": {
+    "min": [
+     0.0049,
+     0.0202,
+     0.0015
+    ],
+    "max": [
+     0.0252,
+     0.02335,
+     0.00233
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     90
+    ],
+    [
+     0,
+     0,
+     100
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 936
+  },
+  {
+   "part_id": "shield-rf",
+   "part_name": "Radio shield can",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Tinned steel",
+   "description": "Stops radio parts interfering with each other and with the cameras.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0226,
+    0.0344,
+    0.00197
+   ],
+   "bounds": {
+    "min": [
+     0.0134,
+     0.0254,
+     0.00152
+    ],
+    "max": [
+     0.0318,
+     0.0434,
+     0.00242
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     102
+    ],
+    [
+     0,
+     0,
+     118
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 588
+  },
+  {
+   "part_id": "shield-power",
+   "part_name": "Modulator shield can",
+   "system": "connectivity",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Tinned steel",
+   "description": "Contains switching noise from the supply modulators.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.021,
+    0.0492,
+    0.00197
+   ],
+   "bounds": {
+    "min": [
+     0.0158,
+     0.0461,
+     0.00152
+    ],
+    "max": [
+     0.0262,
+     0.0523,
+     0.00242
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     102
+    ],
+    [
+     0,
+     0,
+     118
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 580
+  },
+  {
+   "part_id": "connector-board",
+   "part_name": "Connector board",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Small stacked circuit board",
+   "description": "Lifts the display and key connectors over the camera supply chips.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.01635,
+    0.0242,
+    0.001
+   ],
+   "bounds": {
+    "min": [
+     -0.0315,
+     0.0188,
+     0.00075
+    ],
+    "max": [
+     -0.0012,
+     0.0296,
+     0.00125
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     84
+    ],
+    [
+     0,
+     0,
+     92
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 12
+  },
+  {
+   "part_id": "imu-lsm6dso",
+   "part_name": "Motion sensor",
+   "system": "sensors",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ti",
+   "material": "MEMS",
+   "description": "Accelerometer and gyroscope for rotation, steps and camera stabilisation.",
+   "note": "The chip is confirmed. Its exact position is approximate.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.025,
+    0.024,
+    0.00155
+   ],
+   "bounds": {
+    "min": [
+     -0.0265,
+     0.02275,
+     0.00125
+    ],
+    "max": [
+     -0.0235,
+     0.02525,
+     0.00185
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     84
+    ],
+    [
+     0,
+     0,
+     99
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "baro-lps22hh",
+   "part_name": "Pressure sensor",
+   "system": "sensors",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ti",
+   "material": "MEMS",
+   "description": "Barometer that resolves height changes of a single floor.",
+   "note": "The chip is confirmed. Its exact position is approximate.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0204,
+    0.024,
+    0.00155
+   ],
+   "bounds": {
+    "min": [
+     -0.0214,
+     0.023,
+     0.00125
+    ],
+    "max": [
+     -0.0194,
+     0.025,
+     0.00185
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     84
+    ],
+    [
+     0,
+     0,
+     99
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 44
+  },
+  {
+   "part_id": "conn-board-sockets",
+   "part_name": "Connector board sockets",
+   "system": "compute",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polymer with gold contacts",
+   "description": "Socket for the display flex and the link to the main board.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0128,
+    0.02394,
+    0.001065
+   ],
+   "bounds": {
+    "min": [
+     -0.0253,
+     0.01988,
+     -0.0002
+    ],
+    "max": [
+     -0.0003,
+     0.028,
+     0.00233
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     84
+    ],
+    [
+     0,
+     0,
+     92
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 888
+  },
+  {
+   "part_id": "speaker-enclosure",
+   "part_name": "Loudspeaker module",
+   "system": "audio",
+   "parent_id": "antenna-speaker-assembly",
+   "group": "ant",
+   "level": 1,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Moulded polymer",
+   "description": "Sealed back volume for the speaker, and carrier for the lower antennas.",
+   "note": "",
+   "specs": [],
+   "related": [
+    "speaker-driver",
+    "speaker-membrane",
+    "antenna-bottom",
+    "cs35l40-main"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0,
+    -0.0697,
+    0.00241
+   ],
+   "bounds": {
+    "min": [
+     -0.033,
+     -0.08,
+     0.0014
+    ],
+    "max": [
+     0.033,
+     -0.0594,
+     0.00342
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     112
+    ],
+    [
+     0,
+     0,
+     175
+    ],
+    [
+     0,
+     0,
+     225
+    ]
+   ],
+   "window": [
+    0.28,
+    0.48
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 1840
+  },
+  {
+   "part_id": "antenna-bottom",
+   "part_name": "Lower antennas",
+   "system": "connectivity",
+   "parent_id": "antenna-speaker-assembly",
+   "group": "ant",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Laser-structured metal traces",
+   "description": "Main cellular antennas, plated straight onto the plastic.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.009371,
+    -0.070646,
+    0.00337
+   ],
+   "bounds": {
+    "min": [
+     -0.009289,
+     -0.078112,
+     0.00336
+    ],
+    "max": [
+     0.028031,
+     -0.06318,
+     0.00338
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     112
+    ],
+    [
+     0,
+     0,
+     184
+    ],
+    [
+     0,
+     0,
+     237
+    ]
+   ],
+   "window": [
+    0.28,
+    0.48
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 228
+  },
+  {
+   "part_id": "speaker-driver",
+   "part_name": "Loudspeaker basket",
+   "system": "audio",
+   "parent_id": "antenna-speaker-assembly",
+   "group": "ant",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Frame that holds the moving parts.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0209,
+    -0.0677,
+    -0.0004
+   ],
+   "bounds": {
+    "min": [
+     -0.0284,
+     -0.0725,
+     -0.0021
+    ],
+    "max": [
+     -0.0134,
+     -0.0629,
+     0.0013
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     112
+    ],
+    [
+     0,
+     0,
+     161
+    ],
+    [
+     0,
+     0,
+     205
+    ]
+   ],
+   "window": [
+    0.28,
+    0.48
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 436
+  },
+  {
+   "part_id": "speaker-membrane",
+   "part_name": "Loudspeaker membrane",
+   "system": "audio",
+   "parent_id": "antenna-speaker-assembly",
+   "group": "ant",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "none",
+   "material": "Polymer film with stiff centre",
+   "description": "Moves the air.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0209,
+    -0.0677,
+    -0.00184
+   ],
+   "bounds": {
+    "min": [
+     -0.0277,
+     -0.0718,
+     -0.00202
+    ],
+    "max": [
+     -0.0141,
+     -0.0636,
+     -0.00166
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     112
+    ],
+    [
+     0,
+     0,
+     161
+    ],
+    [
+     0,
+     0,
+     193
+    ]
+   ],
+   "window": [
+    0.28,
+    0.48
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 444
+  },
+  {
+   "part_id": "speaker-voice-coil",
+   "part_name": "Loudspeaker voice coil",
+   "system": "audio",
+   "parent_id": "antenna-speaker-assembly",
+   "group": "ant",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "xray",
+   "material": "Copper",
+   "description": "Current in this coil pushes against the magnet and drives the membrane.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0209,
+    -0.0677,
+    -0.00085
+   ],
+   "bounds": {
+    "min": [
+     -0.026,
+     -0.0702,
+     -0.0016
+    ],
+    "max": [
+     -0.0158,
+     -0.0652,
+     -0.0001
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     112
+    ],
+    [
+     0,
+     0,
+     161
+    ],
+    [
+     0,
+     0,
+     199
+    ]
+   ],
+   "window": [
+    0.28,
+    0.48
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 224
+  },
+  {
+   "part_id": "speaker-magnet",
+   "part_name": "Loudspeaker magnet",
+   "system": "audio",
+   "parent_id": "antenna-speaker-assembly",
+   "group": "ant",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "xray",
+   "material": "Neodymium",
+   "description": "Provides the fixed field for the voice coil.",
+   "note": "The darkest block at the lower left of the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0209,
+    -0.0677,
+    -0.0001
+   ],
+   "bounds": {
+    "min": [
+     -0.0277,
+     -0.0718,
+     -0.0014
+    ],
+    "max": [
+     -0.0141,
+     -0.0636,
+     0.0012
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     112
+    ],
+    [
+     0,
+     0,
+     161
+    ],
+    [
+     0,
+     0,
+     214
+    ]
+   ],
+   "window": [
+    0.28,
+    0.48
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 528
+  },
+  {
+   "part_id": "earpiece",
+   "part_name": "Earpiece speaker",
+   "system": "audio",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel, polymer, neodymium",
+   "description": "Call audio, and the upper channel for stereo sound.",
+   "note": "It fires upwards from behind the display through a hairline gap above the glass.",
+   "specs": [],
+   "related": [
+    "cs35l40-rf",
+    "speaker-enclosure"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0056,
+    0.0637,
+    -0.000575
+   ],
+   "bounds": {
+    "min": [
+     0.0004,
+     0.0582,
+     -0.0026
+    ],
+    "max": [
+     0.0108,
+     0.0692,
+     0.00145
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     0,
+     46
+    ],
+    [
+     0,
+     0,
+     46
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 976
+  },
+  {
+   "part_id": "haptic-housing",
+   "part_name": "Vibration motor housing",
+   "system": "audio",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Case of the linear actuator.",
+   "note": "About 10 by 10 mm in the X-ray.",
+   "specs": [],
+   "related": [
+    "haptic-mass",
+    "haptic-coil",
+    "haptic-cs40l25"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    0.0256,
+    -0.0654,
+    -0.0001
+   ],
+   "bounds": {
+    "min": [
+     0.02055,
+     -0.07045,
+     -0.0022
+    ],
+    "max": [
+     0.03065,
+     -0.06035,
+     0.002
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     0,
+     46
+    ],
+    [
+     0,
+     0,
+     68
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 548
+  },
+  {
+   "part_id": "haptic-coil",
+   "part_name": "Vibration motor coil",
+   "system": "audio",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Copper",
+   "description": "Pushes the moving mass back and forth.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0256,
+    -0.0654,
+    -0.0015
+   ],
+   "bounds": {
+    "min": [
+     0.0219,
+     -0.0675,
+     -0.0019
+    ],
+    "max": [
+     0.0293,
+     -0.0633,
+     -0.0011
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     0,
+     46
+    ],
+    [
+     0,
+     0,
+     46
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 224
+  },
+  {
+   "part_id": "haptic-mass",
+   "part_name": "Vibration motor mass",
+   "system": "audio",
+   "parent_id": "lower-assembly",
+   "group": "sub",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Tungsten alloy with magnets",
+   "description": "The weight you feel moving.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0256,
+    -0.0654,
+    0.0002
+   ],
+   "bounds": {
+    "min": [
+     0.0218,
+     -0.0697,
+     -0.0009
+    ],
+    "max": [
+     0.0294,
+     -0.0611,
+     0.0013
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     38
+    ],
+    [
+     0,
+     0,
+     46
+    ],
+    [
+     0,
+     0,
+     57
+    ]
+   ],
+   "window": [
+    0.64,
+    0.8
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 536
+  },
+  {
+   "part_id": "mic-top",
+   "part_name": "Upper microphone",
+   "system": "audio",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "none",
+   "material": "MEMS sensor in a metal can",
+   "description": "Noise cancelling and stereo recording.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0066,
+    0.0768,
+    0.000285
+   ],
+   "bounds": {
+    "min": [
+     -0.0082,
+     0.0752,
+     -0.0002
+    ],
+    "max": [
+     -0.005,
+     0.0784,
+     0.00077
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     76
+    ],
+    [
+     0,
+     0,
+     81
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 112
+  },
+  {
+   "part_id": "antenna-carrier",
+   "part_name": "Upper antenna carrier",
+   "system": "connectivity",
+   "parent_id": "antenna-speaker-assembly",
+   "group": "ant",
+   "level": 1,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Moulded polymer",
+   "description": "Holds the upper antennas and presses board connectors into place.",
+   "note": "This version has no millimetre-wave modules. Those belong to US phones only.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.01,
+    0.068,
+    0.00285
+   ],
+   "bounds": {
+    "min": [
+     -0.014,
+     0.055,
+     0.0025
+    ],
+    "max": [
+     0.034,
+     0.081,
+     0.0032
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     112
+    ],
+    [
+     0,
+     0,
+     175
+    ],
+    [
+     0,
+     0,
+     225
+    ]
+   ],
+   "window": [
+    0.28,
+    0.48
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 984
+  },
+  {
+   "part_id": "antenna-top",
+   "part_name": "Upper antennas",
+   "system": "connectivity",
+   "parent_id": "antenna-speaker-assembly",
+   "group": "ant",
+   "level": 2,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Laser-structured metal traces",
+   "description": "Wi-Fi, GPS and cellular diversity antennas.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.011076,
+    0.068404,
+    0.00322
+   ],
+   "bounds": {
+    "min": [
+     -0.010014,
+     0.057015,
+     0.00321
+    ],
+    "max": [
+     0.032166,
+     0.079793,
+     0.00323
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     112
+    ],
+    [
+     0,
+     0,
+     184
+    ],
+    [
+     0,
+     0,
+     237
+    ]
+   ],
+   "window": [
+    0.28,
+    0.48
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 276
+  },
+  {
+   "part_id": "board-shield-plate",
+   "part_name": "Board cover plate",
+   "system": "connectivity",
+   "parent_id": "antenna-speaker-assembly",
+   "group": "ant",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Pressed steel",
+   "description": "Holds the board connectors down and shields them.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.0187,
+    0.0352,
+    0.0027
+   ],
+   "bounds": {
+    "min": [
+     0.0044,
+     0.0174,
+     0.00262
+    ],
+    "max": [
+     0.033,
+     0.053,
+     0.00278
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     112
+    ],
+    [
+     0,
+     0,
+     163
+    ],
+    [
+     0,
+     0,
+     211
+    ]
+   ],
+   "window": [
+    0.28,
+    0.48
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 368
+  },
+  {
+   "part_id": "camera-bracket",
+   "part_name": "Camera bracket",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Cast alloy",
+   "description": "Aligns the wide and periscope modules to each other.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0122,
+    0.0521,
+    0.00135
+   ],
+   "bounds": {
+    "min": [
+     -0.0326,
+     0.0296,
+     0.001
+    ],
+    "max": [
+     0.0082,
+     0.0746,
+     0.0017
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     0,
+     0,
+     107
+    ],
+    [
+     0,
+     0,
+     108
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 1376
+  },
+  {
+   "part_id": "wide-can",
+   "part_name": "Wide camera cover",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Pressed steel",
+   "description": "Shields the actuator and protects the lens.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.0012
+   ],
+   "bounds": {
+    "min": [
+     -0.0322,
+     0.0469,
+     -0.0013
+    ],
+    "max": [
+     -0.015,
+     0.0631,
+     0.0037
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     194
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    44
+   ],
+   "triangles": 488
+  },
+  {
+   "part_id": "wide-ois-frame",
+   "part_name": "Wide camera actuator frame",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Polymer and spring steel",
+   "description": "Lets the whole lens float so it can move for focus and stabilisation.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.00095
+   ],
+   "bounds": {
+    "min": [
+     -0.0318,
+     0.0473,
+     -0.001
+    ],
+    "max": [
+     -0.0154,
+     0.0627,
+     0.0029
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     144
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -6
+   ],
+   "triangles": 542
+  },
+  {
+   "part_id": "wide-magnets",
+   "part_name": "Wide camera OIS magnets",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "xray",
+   "material": "Neodymium",
+   "description": "Four magnets turn coil current into lens movement.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.0013
+   ],
+   "bounds": {
+    "min": [
+     -0.0313,
+     0.04755,
+     0.0002
+    ],
+    "max": [
+     -0.0159,
+     0.06245,
+     0.0024
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     149
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -1
+   ],
+   "triangles": 176
+  },
+  {
+   "part_id": "wide-ois-coils",
+   "part_name": "Wide camera OIS coils",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Copper",
+   "description": "Push the lens sideways to cancel hand shake.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    -0.0002
+   ],
+   "bounds": {
+    "min": [
+     -0.03155,
+     0.04705,
+     -0.00035
+    ],
+    "max": [
+     -0.01565,
+     0.06295,
+     -5e-05
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     139
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -11
+   ],
+   "triangles": 896
+  },
+  {
+   "part_id": "wide-barrel",
+   "part_name": "Wide lens barrel",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Blackened polymer",
+   "description": "Holds the lens elements in line.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.00215
+   ],
+   "bounds": {
+    "min": [
+     -0.0298,
+     0.0488,
+     -0.0009
+    ],
+    "max": [
+     -0.0174,
+     0.0612,
+     0.0052
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     183
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    33
+   ],
+   "triangles": 1120
+  },
+  {
+   "part_id": "wide-lens-1",
+   "part_name": "Wide lens element 1",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Collects light and starts bending it. The shape sets the f/1.8 opening.",
+   "note": "Samsung has not published the element count or shapes. This stack is schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.004825
+   ],
+   "bounds": {
+    "min": [
+     -0.02672,
+     0.05188,
+     0.004225
+    ],
+    "max": [
+     -0.02048,
+     0.05812,
+     0.005425
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     177
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    27
+   ],
+   "triangles": 1920
+  },
+  {
+   "part_id": "wide-lens-2",
+   "part_name": "Wide lens element 2",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Negative element that corrects colour error from the first.",
+   "note": "Samsung has not published the element count or shapes. This stack is schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.003375
+   ],
+   "bounds": {
+    "min": [
+     -0.02692,
+     0.05168,
+     0.00295
+    ],
+    "max": [
+     -0.02028,
+     0.05832,
+     0.0038
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     172.5
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    22.5
+   ],
+   "triangles": 1920
+  },
+  {
+   "part_id": "wide-lens-3",
+   "part_name": "Wide lens element 3",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Balances spherical error across the opening.",
+   "note": "Samsung has not published the element count or shapes. This stack is schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.002825
+   ],
+   "bounds": {
+    "min": [
+     -0.02722,
+     0.05138,
+     0.0024
+    ],
+    "max": [
+     -0.01998,
+     0.05862,
+     0.00325
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     168.5
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    18.5
+   ],
+   "triangles": 1920
+  },
+  {
+   "part_id": "wide-lens-4",
+   "part_name": "Wide lens element 4",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Flattens the image towards the edges.",
+   "note": "Samsung has not published the element count or shapes. This stack is schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.0018
+   ],
+   "bounds": {
+    "min": [
+     -0.02762,
+     0.05098,
+     0.001375
+    ],
+    "max": [
+     -0.01958,
+     0.05902,
+     0.002225
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     164.5
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    14.5
+   ],
+   "triangles": 1920
+  },
+  {
+   "part_id": "wide-lens-5",
+   "part_name": "Wide lens element 5",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Bends oblique rays before they reach the corners.",
+   "note": "Samsung has not published the element count or shapes. This stack is schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.0014
+   ],
+   "bounds": {
+    "min": [
+     -0.02812,
+     0.05048,
+     0.00105
+    ],
+    "max": [
+     -0.01908,
+     0.05952,
+     0.00175
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     160.5
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    10.5
+   ],
+   "triangles": 1920
+  },
+  {
+   "part_id": "wide-lens-6",
+   "part_name": "Wide lens element 6",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Reduces distortion.",
+   "note": "Samsung has not published the element count or shapes. This stack is schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    0.00035
+   ],
+   "bounds": {
+    "min": [
+     -0.02862,
+     0.04998,
+     -2.5e-05
+    ],
+    "max": [
+     -0.01858,
+     0.06002,
+     0.000725
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     157
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    7
+   ],
+   "triangles": 1920
+  },
+  {
+   "part_id": "wide-lens-7",
+   "part_name": "Wide lens element 7",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Field element that steers light almost straight into the pixels.",
+   "note": "Samsung has not published the element count or shapes. This stack is schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    -0.000175
+   ],
+   "bounds": {
+    "min": [
+     -0.02912,
+     0.04948,
+     -0.000525
+    ],
+    "max": [
+     -0.01808,
+     0.06052,
+     0.000175
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     153.5
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    3.5
+   ],
+   "triangles": 1920
+  },
+  {
+   "part_id": "wide-ir-filter",
+   "part_name": "Wide camera infrared filter",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "none",
+   "material": "Coated glass",
+   "description": "Removes infrared light the eye cannot see but the sensor can.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    -0.00116
+   ],
+   "bounds": {
+    "min": [
+     -0.0292,
+     0.0504,
+     -0.00124
+    ],
+    "max": [
+     -0.018,
+     0.0596,
+     -0.00108
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     134
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -16
+   ],
+   "triangles": 12
+  },
+  {
+   "part_id": "wide-sensor",
+   "part_name": "108 MP sensor",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "samsung-hm1",
+   "material": "Silicon, ISOCELL Bright HM1",
+   "description": "Turns light into 108 million samples.",
+   "note": "1/1.33 inch, 0.8 µm pixels. Nine neighbours combine into one 2.4 µm pixel for 12 MP photos.",
+   "specs": [
+    [
+     "Resolution",
+     "108 MP"
+    ],
+    [
+     "Format",
+     "1/1.33 in"
+    ],
+    [
+     "Pixel",
+     "0.8 µm, 2.4 µm combined"
+    ],
+    [
+     "Aperture",
+     "f/1.8"
+    ],
+    [
+     "Equivalent",
+     "26 mm"
+    ]
+   ],
+   "related": [
+    "wide-barrel",
+    "wide-ir-filter",
+    "wide-flex",
+    "exynos-990"
+   ],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    -0.001585
+   ],
+   "bounds": {
+    "min": [
+     -0.0302,
+     0.0492,
+     -0.00175
+    ],
+    "max": [
+     -0.017,
+     0.0608,
+     -0.00142
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     129
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -21
+   ],
+   "triangles": 764
+  },
+  {
+   "part_id": "wide-substrate",
+   "part_name": "Wide sensor board",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Circuit board",
+   "description": "Carries the sensor and its supply parts.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.055,
+    -0.002055
+   ],
+   "bounds": {
+    "min": [
+     -0.0319,
+     0.0472,
+     -0.00235
+    ],
+    "max": [
+     -0.0153,
+     0.0628,
+     -0.00176
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     124
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -26
+   ],
+   "triangles": 220
+  },
+  {
+   "part_id": "wide-flex",
+   "part_name": "Wide camera flex",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polyimide flex",
+   "description": "Sends image data to the processor.",
+   "note": "The real cable is printed with the text Z3_HM1.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.004962,
+    0.051374,
+    -0.00068
+   ],
+   "bounds": {
+    "min": [
+     -0.017723,
+     0.0469,
+     -0.0022
+    ],
+    "max": [
+     0.0078,
+     0.055848,
+     0.00084
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     1,
+     122
+    ],
+    [
+     -8.0,
+     1.6,
+     124
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -26
+   ],
+   "triangles": 268
+  },
+  {
+   "part_id": "tele-shield",
+   "part_name": "Periscope cover",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Pressed steel",
+   "description": "Shields the periscope and carries its rectangular opening.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0139,
+    0.0384,
+    0.00275
+   ],
+   "bounds": {
+    "min": [
+     -0.0286,
+     0.0312,
+     0.00175
+    ],
+    "max": [
+     0.0008,
+     0.0456,
+     0.00375
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -8.0,
+     -14.4,
+     164
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    20
+   ],
+   "triangles": 440
+  },
+  {
+   "part_id": "tele-housing",
+   "part_name": "Periscope housing",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Blackened polymer",
+   "description": "Light-tight tunnel that holds prism, lenses and sensor in one line.",
+   "note": "About 29 mm long. As an upright lens it would stand far out of the phone.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0139,
+    0.0384,
+    0.00055
+   ],
+   "bounds": {
+    "min": [
+     -0.0282,
+     0.0316,
+     -0.0023
+    ],
+    "max": [
+     0.0004,
+     0.0452,
+     0.0034
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -8.0,
+     -14.4,
+     124
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -15
+   ],
+   "triangles": 620
+  },
+  {
+   "part_id": "tele-prism",
+   "part_name": "Periscope prism",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Optical glass",
+   "description": "Turns incoming light by 90 degrees, along the width of the phone.",
+   "note": "",
+   "specs": [],
+   "related": [
+    "tele-prism-holder",
+    "tele-prism-coils",
+    "tele-lens-1",
+    "periscope-window"
+   ],
+   "bundle": "optics",
+   "pivot": [
+    -0.02365,
+    0.0384,
+    0.0007
+   ],
+   "bounds": {
+    "min": [
+     -0.026934,
+     0.0341,
+     -0.001555
+    ],
+    "max": [
+     -0.0203,
+     0.0427,
+     0.003
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -11.5,
+     -14.4,
+     150
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    -10,
+    0,
+    0
+   ],
+   "triangles": 32
+  },
+  {
+   "part_id": "tele-prism-holder",
+   "part_name": "Prism carrier",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polymer",
+   "description": "Tilts the prism in tiny steps to cancel hand shake.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0239,
+    0.0384,
+    0.00062
+   ],
+   "bounds": {
+    "min": [
+     -0.0275,
+     0.0335,
+     -0.00186
+    ],
+    "max": [
+     -0.0203,
+     0.0433,
+     0.0031
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -11.5,
+     -14.4,
+     142
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    -10,
+    0,
+    -6
+   ],
+   "triangles": 140
+  },
+  {
+   "part_id": "tele-prism-coils",
+   "part_name": "Prism OIS coils",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Copper",
+   "description": "Drive the prism carrier.",
+   "note": "iFixit photographed the copper coils and magnets under the prism.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0384,
+    0.0006
+   ],
+   "bounds": {
+    "min": [
+     -0.0261,
+     0.03291,
+     -0.0008
+    ],
+    "max": [
+     -0.0215,
+     0.04389,
+     0.002
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -11.5,
+     -14.4,
+     124
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    -10,
+    0,
+    -15
+   ],
+   "triangles": 448
+  },
+  {
+   "part_id": "tele-prism-magnets",
+   "part_name": "Prism OIS magnets",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Neodymium",
+   "description": "Attached to the prism carrier, they react to the coils.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0384,
+    0.0006
+   ],
+   "bounds": {
+    "min": [
+     -0.0256,
+     0.03331,
+     -0.0005
+    ],
+    "max": [
+     -0.022,
+     0.04349,
+     0.0017
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -11.5,
+     -14.4,
+     142
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    -10,
+    0,
+    -6
+   ],
+   "triangles": 24
+  },
+  {
+   "part_id": "tele-bearings",
+   "part_name": "Prism bearings",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Ceramic balls",
+   "description": "Let the prism tilt with almost no friction.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0384,
+    -0.00155
+   ],
+   "bounds": {
+    "min": [
+     -0.02725,
+     0.032659,
+     -0.0019
+    ],
+    "max": [
+     -0.02035,
+     0.044141,
+     -0.0012
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -11.5,
+     -14.4,
+     135
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    -10,
+    0,
+    -10
+   ],
+   "triangles": 448
+  },
+  {
+   "part_id": "tele-rails",
+   "part_name": "Focus rails",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polished steel",
+   "description": "The lens carriage slides along these to focus.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.009,
+    0.0384,
+    -0.0012
+   ],
+   "bounds": {
+    "min": [
+     -0.0176,
+     0.0329,
+     -0.0016
+    ],
+    "max": [
+     -0.0004,
+     0.0439,
+     -0.0008
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -8.0,
+     -14.4,
+     131
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -11
+   ],
+   "triangles": 192
+  },
+  {
+   "part_id": "tele-carriage",
+   "part_name": "Periscope lens carriage",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Blackened polymer",
+   "description": "Moves the lens group along the tunnel.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0098,
+    0.0384,
+    0.00055
+   ],
+   "bounds": {
+    "min": [
+     -0.0134,
+     0.0327,
+     -0.00185
+    ],
+    "max": [
+     -0.0062,
+     0.0441,
+     0.00295
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -8.0,
+     -14.4,
+     138
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -9
+   ],
+   "triangles": 568
+  },
+  {
+   "part_id": "tele-lens-1",
+   "part_name": "Periscope lens element 1",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Optical glass and plastic",
+   "description": "Collects the light coming out of the prism.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.016875,
+    0.0384,
+    0.00055
+   ],
+   "bounds": {
+    "min": [
+     -0.0175,
+     0.03591,
+     -0.00194
+    ],
+    "max": [
+     -0.01625,
+     0.04089,
+     0.00304
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -9.05,
+     -14.4,
+     150
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    -3,
+    0,
+    0
+   ],
+   "triangles": 1952
+  },
+  {
+   "part_id": "tele-lens-2",
+   "part_name": "Periscope lens element 2",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Optical glass and plastic",
+   "description": "Corrects colour error, which matters more at long focal lengths.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.01515,
+    0.0384,
+    0.00055
+   ],
+   "bounds": {
+    "min": [
+     -0.01545,
+     0.03596,
+     -0.00189
+    ],
+    "max": [
+     -0.01485,
+     0.04084,
+     0.00299
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -8.0,
+     -14.4,
+     150
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 1952
+  },
+  {
+   "part_id": "tele-lens-3",
+   "part_name": "Periscope lens element 3",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Optical glass and plastic",
+   "description": "Main converging element of the moving group.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.012275,
+    0.0384,
+    0.00055
+   ],
+   "bounds": {
+    "min": [
+     -0.0129,
+     0.03606,
+     -0.00179
+    ],
+    "max": [
+     -0.01165,
+     0.04074,
+     0.00289
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -6.775,
+     -14.4,
+     150
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    3.5,
+    0,
+    0
+   ],
+   "triangles": 1952
+  },
+  {
+   "part_id": "tele-lens-4",
+   "part_name": "Periscope lens element 4",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Optical glass and plastic",
+   "description": "Negative element that lengthens the focal length.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0103,
+    0.0384,
+    0.00055
+   ],
+   "bounds": {
+    "min": [
+     -0.010625,
+     0.03616,
+     -0.00169
+    ],
+    "max": [
+     -0.009975,
+     0.04064,
+     0.00279
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -5.55,
+     -14.4,
+     150
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    7,
+    0,
+    0
+   ],
+   "triangles": 1952
+  },
+  {
+   "part_id": "tele-lens-5",
+   "part_name": "Periscope lens element 5",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Optical glass and plastic",
+   "description": "Evens out sharpness across the sensor.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0082,
+    0.0384,
+    0.00055
+   ],
+   "bounds": {
+    "min": [
+     -0.008775,
+     0.03611,
+     -0.00174
+    ],
+    "max": [
+     -0.007625,
+     0.04069,
+     0.00284
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -4.15,
+     -14.4,
+     150
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    11,
+    0,
+    0
+   ],
+   "triangles": 1952
+  },
+  {
+   "part_id": "tele-ir-filter",
+   "part_name": "Periscope infrared filter",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "none",
+   "material": "Coated glass",
+   "description": "Removes infrared light before the sensor.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0024,
+    0.0384,
+    0.00065
+   ],
+   "bounds": {
+    "min": [
+     -0.0025,
+     0.0344,
+     -0.0016
+    ],
+    "max": [
+     -0.0023,
+     0.0424,
+     0.0029
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -2.4,
+     -14.4,
+     150
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    16,
+    0,
+    0
+   ],
+   "triangles": 12
+  },
+  {
+   "part_id": "tele-sensor",
+   "part_name": "48 MP periscope sensor",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Silicon",
+   "description": "Stands upright at the end of the tunnel.",
+   "note": "1/2 inch, 0.8 µm pixels, combined four to one for 12 MP output.",
+   "specs": [
+    [
+     "Resolution",
+     "48 MP"
+    ],
+    [
+     "Format",
+     "1/2 in"
+    ],
+    [
+     "Pixel",
+     "0.8 µm"
+    ],
+    [
+     "Aperture",
+     "f/3.5"
+    ],
+    [
+     "Equivalent",
+     "102 mm"
+    ]
+   ],
+   "related": [
+    "tele-ir-filter",
+    "tele-carriage",
+    "tele-prism",
+    "tele-flex"
+   ],
+   "bundle": "optics",
+   "pivot": [
+    -0.0011,
+    0.0384,
+    0.000675
+   ],
+   "bounds": {
+    "min": [
+     -0.0015,
+     0.0332,
+     -0.00185
+    ],
+    "max": [
+     -0.0007,
+     0.0436,
+     0.0032
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -0.3,
+     -14.4,
+     134
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    22,
+    0,
+    0
+   ],
+   "triangles": 24
+  },
+  {
+   "part_id": "tele-flex",
+   "part_name": "Periscope flex",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polyimide flex",
+   "description": "Connects sensor, focus and stabilisation.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.005987,
+    0.028563,
+    -0.001725
+   ],
+   "bounds": {
+    "min": [
+     -0.011574,
+     0.025094,
+     -0.00194
+    ],
+    "max": [
+     -0.0004,
+     0.032033,
+     -0.00151
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     -9,
+     122
+    ],
+    [
+     -8.0,
+     -14.4,
+     124
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -15
+   ],
+   "triangles": 376
+  },
+  {
+   "part_id": "uw-can",
+   "part_name": "Ultra-wide cover",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Cast alloy",
+   "description": "Holds the ultra-wide module.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0693,
+    0.00115
+   ],
+   "bounds": {
+    "min": [
+     -0.029,
+     0.0643,
+     -0.001
+    ],
+    "max": [
+     -0.0182,
+     0.0743,
+     0.0033
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     12,
+     122
+    ],
+    [
+     -8.0,
+     19.2,
+     164
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    28
+   ],
+   "triangles": 512
+  },
+  {
+   "part_id": "uw-barrel",
+   "part_name": "Ultra-wide barrel",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Blackened polymer",
+   "description": "Holds the lens elements in line.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0693,
+    0.0022
+   ],
+   "bounds": {
+    "min": [
+     -0.0279,
+     0.065,
+     -0.0006
+    ],
+    "max": [
+     -0.0193,
+     0.0736,
+     0.005
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     12,
+     122
+    ],
+    [
+     -8.0,
+     19.2,
+     156
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    20
+   ],
+   "triangles": 672
+  },
+  {
+   "part_id": "uw-lens-1",
+   "part_name": "Ultra-wide lens element 1",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Strongly curved front element that accepts light from 120 degrees.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0693,
+    0.00455
+   ],
+   "bounds": {
+    "min": [
+     -0.0265,
+     0.0664,
+     0.004075
+    ],
+    "max": [
+     -0.0207,
+     0.0722,
+     0.005025
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     12,
+     122
+    ],
+    [
+     -8.0,
+     19.2,
+     149
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    13
+   ],
+   "triangles": 1632
+  },
+  {
+   "part_id": "uw-lens-2",
+   "part_name": "Ultra-wide lens element 2",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Straightens steep rays.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0693,
+    0.0033
+   ],
+   "bounds": {
+    "min": [
+     -0.026,
+     0.0669,
+     0.003025
+    ],
+    "max": [
+     -0.0212,
+     0.0717,
+     0.003575
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     12,
+     122
+    ],
+    [
+     -8.0,
+     19.2,
+     144.5
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    8.5
+   ],
+   "triangles": 1632
+  },
+  {
+   "part_id": "uw-lens-3",
+   "part_name": "Ultra-wide lens element 3",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Main converging element.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0693,
+    0.002325
+   ],
+   "bounds": {
+    "min": [
+     -0.0258,
+     0.0671,
+     0.00175
+    ],
+    "max": [
+     -0.0214,
+     0.0715,
+     0.0029
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     12,
+     122
+    ],
+    [
+     -8.0,
+     19.2,
+     140
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    4
+   ],
+   "triangles": 1632
+  },
+  {
+   "part_id": "uw-lens-4",
+   "part_name": "Ultra-wide lens element 4",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Corrects colour error.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0693,
+    0.001225
+   ],
+   "bounds": {
+    "min": [
+     -0.0262,
+     0.0667,
+     0.00085
+    ],
+    "max": [
+     -0.021,
+     0.0719,
+     0.0016
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     12,
+     122
+    ],
+    [
+     -8.0,
+     19.2,
+     135.5
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -0.5
+   ],
+   "triangles": 1632
+  },
+  {
+   "part_id": "uw-lens-5",
+   "part_name": "Ultra-wide lens element 5",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "schematic",
+   "source_reference": "none",
+   "material": "Moulded optical plastic",
+   "description": "Pulls the picture flat at the corners.",
+   "note": "Element count and shapes are schematic.",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0693,
+    0.000625
+   ],
+   "bounds": {
+    "min": [
+     -0.0268,
+     0.0661,
+     0.0003
+    ],
+    "max": [
+     -0.0204,
+     0.0725,
+     0.00095
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     12,
+     122
+    ],
+    [
+     -8.0,
+     19.2,
+     131
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -5
+   ],
+   "triangles": 1632
+  },
+  {
+   "part_id": "uw-sensor",
+   "part_name": "12 MP ultra-wide sensor",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "gsma",
+   "material": "Silicon",
+   "description": "Fewer but larger pixels, 1.4 µm each.",
+   "note": "",
+   "specs": [
+    [
+     "Resolution",
+     "12 MP"
+    ],
+    [
+     "Pixel",
+     "1.4 µm"
+    ],
+    [
+     "Aperture",
+     "f/2.2"
+    ],
+    [
+     "Equivalent",
+     "13 mm"
+    ]
+   ],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0236,
+    0.0693,
+    -0.001425
+   ],
+   "bounds": {
+    "min": [
+     -0.0287,
+     0.0646,
+     -0.00175
+    ],
+    "max": [
+     -0.0185,
+     0.074,
+     -0.0011
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     12,
+     122
+    ],
+    [
+     -8.0,
+     19.2,
+     124
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -12
+   ],
+   "triangles": 120
+  },
+  {
+   "part_id": "uw-flex",
+   "part_name": "Ultra-wide flex",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Polyimide flex",
+   "description": "Sends image data to the board.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.016354,
+    0.0684,
+    -0.00145
+   ],
+   "bounds": {
+    "min": [
+     -0.020308,
+     0.0646,
+     -0.0017
+    ],
+    "max": [
+     -0.0124,
+     0.0722,
+     -0.0012
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     -5,
+     12,
+     122
+    ],
+    [
+     -8.0,
+     19.2,
+     124
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -12
+   ],
+   "triangles": 160
+  },
+  {
+   "part_id": "tof-can",
+   "part_name": "DepthVision receiver cover",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ifixit",
+   "material": "Pressed steel",
+   "description": "Shields the time-of-flight receiver.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0069,
+    0.0554,
+    0.002475
+   ],
+   "bounds": {
+    "min": [
+     -0.0113,
+     0.0498,
+     0.00105
+    ],
+    "max": [
+     -0.0025,
+     0.061,
+     0.0039
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     9,
+     5,
+     122
+    ],
+    [
+     14.4,
+     8.0,
+     143
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    16
+   ],
+   "triangles": 464
+  },
+  {
+   "part_id": "tof-lens",
+   "part_name": "DepthVision lens",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Moulded optical plastic",
+   "description": "Collects returning infrared light.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0069,
+    0.0554,
+    0.0034
+   ],
+   "bounds": {
+    "min": [
+     -0.0095,
+     0.0528,
+     0.0018
+    ],
+    "max": [
+     -0.0043,
+     0.058,
+     0.005
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     9,
+     5,
+     122
+    ],
+    [
+     14.4,
+     8.0,
+     136
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    9
+   ],
+   "triangles": 3624
+  },
+  {
+   "part_id": "tof-sensor",
+   "part_name": "DepthVision sensor",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "gsma",
+   "material": "Silicon, 0.3 MP",
+   "description": "Measures how long infrared light takes to come back.",
+   "note": "",
+   "specs": [
+    [
+     "Resolution",
+     "0.3 MP"
+    ]
+   ],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    -0.0069,
+    0.0554,
+    0.00116
+   ],
+   "bounds": {
+    "min": [
+     -0.0109,
+     0.0504,
+     0.00092
+    ],
+    "max": [
+     -0.0029,
+     0.0604,
+     0.0014
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     9,
+     5,
+     122
+    ],
+    [
+     14.4,
+     8.0,
+     124
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -3
+   ],
+   "triangles": 24
+  },
+  {
+   "part_id": "tof-emitter",
+   "part_name": "DepthVision emitter",
+   "system": "camera",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "Infrared laser array",
+   "description": "Lights the scene with pulsed infrared you cannot see.",
+   "note": "",
+   "specs": [],
+   "related": [
+    "tof-sensor",
+    "tof-lens"
+   ],
+   "bundle": "internals",
+   "pivot": [
+    -0.007,
+    0.0636,
+    0.00111
+   ],
+   "bounds": {
+    "min": [
+     -0.0093,
+     0.0615,
+     -0.00018
+    ],
+    "max": [
+     -0.0047,
+     0.0657,
+     0.0024
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     76
+    ],
+    [
+     0,
+     0,
+     84
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 536
+  },
+  {
+   "part_id": "flash-led",
+   "part_name": "LED flash",
+   "system": "camera",
+   "parent_id": "logic-assembly",
+   "group": "main",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "ti",
+   "material": "LED with silicone lens",
+   "description": "Lights the scene for photos and works as a torch.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.0069,
+    0.0697,
+    0.00086
+   ],
+   "bounds": {
+    "min": [
+     -0.0086,
+     0.068,
+     -0.00018
+    ],
+    "max": [
+     -0.0052,
+     0.0714,
+     0.0019
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     45
+    ],
+    [
+     0,
+     0,
+     76
+    ],
+    [
+     0,
+     0,
+     84
+    ]
+   ],
+   "window": [
+    0.58,
+    0.76
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 460
+  },
+  {
+   "part_id": "front-can",
+   "part_name": "40 MP selfie camera",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Moulded housing",
+   "description": "Looks through the hole in the display.",
+   "note": "Its sensor has 0.7 µm pixels, which TechInsights described as the first at that size.",
+   "specs": [
+    [
+     "Resolution",
+     "40 MP"
+    ],
+    [
+     "Aperture",
+     "f/2.2"
+    ],
+    [
+     "Pixel",
+     "0.7 µm"
+    ]
+   ],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    0.0,
+    0.0768,
+    -0.000325
+   ],
+   "bounds": {
+    "min": [
+     -0.0043,
+     0.0727,
+     -0.0024
+    ],
+    "max": [
+     0.0043,
+     0.0809,
+     0.00175
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     8,
+     14,
+     122
+    ],
+    [
+     12.8,
+     22.4,
+     134
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    5
+   ],
+   "triangles": 440
+  },
+  {
+   "part_id": "front-lens",
+   "part_name": "Selfie camera lens",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "xray",
+   "material": "Moulded optical plastic",
+   "description": "Narrow nose that fits the punch hole.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    0.0,
+    0.077,
+    -0.002975
+   ],
+   "bounds": {
+    "min": [
+     -0.0026,
+     0.0744,
+     -0.00355
+    ],
+    "max": [
+     0.0026,
+     0.0796,
+     -0.0024
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     8,
+     14,
+     122
+    ],
+    [
+     12.8,
+     22.4,
+     124
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    -5
+   ],
+   "triangles": 1992
+  },
+  {
+   "part_id": "front-flex",
+   "part_name": "Selfie camera flex",
+   "system": "camera",
+   "parent_id": "camera-assembly",
+   "group": "cam",
+   "level": 3,
+   "geometry_status": "approximated",
+   "source_reference": "ifixit",
+   "material": "Polyimide flex",
+   "description": "Runs around the earpiece to the main board.",
+   "note": "",
+   "specs": [],
+   "related": [],
+   "bundle": "optics",
+   "pivot": [
+    0.001862,
+    0.065033,
+    0.000999
+   ],
+   "bounds": {
+    "min": [
+     -0.000839,
+     0.05431,
+     0.0009
+    ],
+    "max": [
+     0.004564,
+     0.075755,
+     0.001097
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     72
+    ],
+    [
+     8,
+     14,
+     122
+    ],
+    [
+     12.8,
+     22.4,
+     134
+    ]
+   ],
+   "window": [
+    0.48,
+    0.66
+   ],
+   "bench": [
+    0,
+    0,
+    5
+   ],
+   "triangles": 148
+  },
+  {
+   "part_id": "screw-01",
+   "part_name": "Phillips screw 1",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.02345,
+    0.077242,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     -0.0246,
+     0.076092,
+     -0.00045
+    ],
+    "max": [
+     -0.0223,
+     0.078392,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-02",
+   "part_name": "Phillips screw 2",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.031003,
+    0.06941,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     -0.032153,
+     0.06826,
+     -0.00045
+    ],
+    "max": [
+     -0.029853,
+     0.07056,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-03",
+   "part_name": "Phillips screw 3",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.030552,
+    0.030477,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     -0.031702,
+     0.029327,
+     -0.00045
+    ],
+    "max": [
+     -0.029402,
+     0.031627,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-04",
+   "part_name": "Phillips screw 4",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.031567,
+    0.020261,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     -0.032717,
+     0.019111,
+     -0.00045
+    ],
+    "max": [
+     -0.030417,
+     0.021411,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-05",
+   "part_name": "Phillips screw 5",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.000789,
+    0.019353,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     -0.000361,
+     0.018203,
+     -0.00045
+    ],
+    "max": [
+     0.001939,
+     0.020503,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-06",
+   "part_name": "Phillips screw 6",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.005411,
+    0.040465,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.004261,
+     0.039315,
+     -0.00045
+    ],
+    "max": [
+     0.006561,
+     0.041615,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-07",
+   "part_name": "Phillips screw 7",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.010372,
+    0.05193,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.009222,
+     0.05078,
+     -0.00045
+    ],
+    "max": [
+     0.011522,
+     0.05308,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-08",
+   "part_name": "Phillips screw 8",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.002029,
+    0.068388,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     -0.003179,
+     0.067238,
+     -0.00045
+    ],
+    "max": [
+     -0.000879,
+     0.069538,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-09",
+   "part_name": "Phillips screw 9",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.009245,
+    0.074972,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.008095,
+     0.073822,
+     -0.00045
+    ],
+    "max": [
+     0.010395,
+     0.076122,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-10",
+   "part_name": "Phillips screw 10",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.033033,
+    0.065891,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.031883,
+     0.064741,
+     -0.00045
+    ],
+    "max": [
+     0.034183,
+     0.067041,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-11",
+   "part_name": "Phillips screw 11",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.029876,
+    0.045233,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.028726,
+     0.044083,
+     -0.00045
+    ],
+    "max": [
+     0.031026,
+     0.046383,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-12",
+   "part_name": "Phillips screw 12",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.029876,
+    0.020034,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.028726,
+     0.018884,
+     -0.00045
+    ],
+    "max": [
+     0.031026,
+     0.021184,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-13",
+   "part_name": "Phillips screw 13",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.033145,
+    -0.063394,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.031995,
+     -0.064544,
+     -0.00045
+    ],
+    "max": [
+     0.034295,
+     -0.062244,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-14",
+   "part_name": "Phillips screw 14",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.030101,
+    -0.074745,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.028951,
+     -0.075895,
+     -0.00045
+    ],
+    "max": [
+     0.031251,
+     -0.073595,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-15",
+   "part_name": "Phillips screw 15",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.015671,
+    -0.070885,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.014521,
+     -0.072035,
+     -0.00045
+    ],
+    "max": [
+     0.016821,
+     -0.069735,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-16",
+   "part_name": "Phillips screw 16",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.00451,
+    -0.067934,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.00336,
+     -0.069084,
+     -0.00045
+    ],
+    "max": [
+     0.00566,
+     -0.066784,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-17",
+   "part_name": "Phillips screw 17",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.006877,
+    -0.075426,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     -0.008027,
+     -0.076576,
+     -0.00045
+    ],
+    "max": [
+     -0.005727,
+     -0.074276,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-18",
+   "part_name": "Phillips screw 18",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    0.007103,
+    -0.075426,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     0.005953,
+     -0.076576,
+     -0.00045
+    ],
+    "max": [
+     0.008253,
+     -0.074276,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-19",
+   "part_name": "Phillips screw 19",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.010485,
+    -0.074745,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     -0.011635,
+     -0.075895,
+     -0.00045
+    ],
+    "max": [
+     -0.009335,
+     -0.073595,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  },
+  {
+   "part_id": "screw-20",
+   "part_name": "Phillips screw 20",
+   "system": "fasteners",
+   "parent_id": "fasteners",
+   "group": "screws",
+   "level": 2,
+   "geometry_status": "confirmed",
+   "source_reference": "xray",
+   "material": "Steel",
+   "description": "Holds carriers and boards to the midframe.",
+   "note": "All internal screws are the same type. Position read from the X-ray.",
+   "specs": [],
+   "related": [],
+   "bundle": "internals",
+   "pivot": [
+    -0.028072,
+    -0.075653,
+    0.00245
+   ],
+   "bounds": {
+    "min": [
+     -0.029222,
+     -0.076803,
+     -0.00045
+    ],
+    "max": [
+     -0.026922,
+     -0.074503,
+     0.00287
+    ]
+   },
+   "explode_vector": [
+    [
+     0,
+     0,
+     155
+    ],
+    [
+     0,
+     0,
+     226
+    ],
+    [
+     0,
+     0,
+     300
+    ]
+   ],
+   "window": [
+    0.1,
+    0.3
+   ],
+   "bench": [
+    0,
+    0,
+    0
+   ],
+   "triangles": 392
+  }
+ ]
+}

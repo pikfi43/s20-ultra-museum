@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+blender/out/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
+trailer/
